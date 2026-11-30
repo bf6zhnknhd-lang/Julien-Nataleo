@@ -23,6 +23,14 @@
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
   },
+  "261842": {
+    "title": "Contracting Officer (NMI)",
+    "location": "Italy",
+    "deadline": "14-Dec-2026, 10:59:00 PM",
+    "org": "Joint Force Command Naples (JFCNP)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-30T17:33:08.765586+00:00"
+  },
   "260215": {
     "title": "Visiting Scientist Programme",
     "location": "Italy-La Spezia",
@@ -38,14 +46,6 @@
     "org": "Centre for Maritime Research and Experimentation (CMRE)",
     "grade": "NATO Grade G2",
     "first_seen": "2026-10-06T11:06:45.981458+00:00"
-  },
-  "261799": {
-    "title": "TEMPORARY STAFF: ACO Fund Manager",
-    "location": "Belgium-Mons",
-    "deadline": "29-Nov-2026, 10:59:00 PM",
-    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-    "grade": "NATO Grade G12",
-    "first_seen": "2026-11-25T19:33:39.365928+00:00"
   },
   "261428": {
     "title": "Temporary Staff (NATO HQ)",
@@ -71,6 +71,14 @@
     "grade": "TEMP",
     "first_seen": "2026-10-06T11:06:45.981458+00:00"
   },
+  "261855": {
+    "title": "TEMPORARY POST: PROOFREADER",
+    "location": "Belgium-Mons",
+    "deadline": "06-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G8",
+    "first_seen": "2026-11-30T17:33:08.765586+00:00"
+  },
   "261774": {
     "title": "TEMPORARY POST - Staff Officer (Contracting)",
     "location": "Belgium-Mons",
@@ -78,6 +86,22 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
+  },
+  "261757": {
+    "title": "TEMPORARY POST - Red Intel BSO Collator",
+    "location": "Belgium-Mons",
+    "deadline": "05-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G11",
+    "first_seen": "2026-11-30T17:33:08.765586+00:00"
+  },
+  "261861": {
+    "title": "TEMPORARY POST - OSINT Infrastructure Analyst",
+    "location": "Belgium-Mons",
+    "deadline": "06-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G8",
+    "first_seen": "2026-11-30T17:33:08.765586+00:00"
   },
   "261787": {
     "title": "TEMPORARY POST - Civil Engineer",
@@ -302,14 +326,6 @@
     "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
     "grade": "NATO Grade G20",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
-  },
-  "261736": {
-    "title": "Mechanical, Electrical and Plumbing (MEP) Installations Lead",
-    "location": "Belgium-Brussels",
-    "deadline": "29-Nov-2026, 10:59:00 PM",
-    "org": "NATO International Staff (NATO IS)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-10T15:24:23.362061+00:00"
   },
   "261816": {
     "title": "Investigator",

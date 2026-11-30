@@ -1,6 +1,64 @@
 {
-  "total": 51,
+  "total": 53,
   "jobs": [
+    {
+      "job_number": "261842",
+      "title": "Contracting Officer (NMI)",
+      "location": "Italy",
+      "deadline": "14-Dec-2026, 10:59:00 PM",
+      "org": "Joint Force Command Naples (JFCNP)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-11-30T17:33:08.765586+00:00",
+      "salary": "5,879.80Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261842",
+      "is_new": true,
+      "match_score": 2,
+      "matched_keywords": [
+        "contracting"
+      ]
+    },
+    {
+      "job_number": "261861",
+      "title": "TEMPORARY POST - OSINT Infrastructure Analyst",
+      "location": "Belgium-Mons",
+      "deadline": "06-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G8",
+      "first_seen": "2026-11-30T17:33:08.765586+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261861",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261757",
+      "title": "TEMPORARY POST - Red Intel BSO Collator",
+      "location": "Belgium-Mons",
+      "deadline": "05-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G11",
+      "first_seen": "2026-11-30T17:33:08.765586+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261757",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261855",
+      "title": "TEMPORARY POST: PROOFREADER",
+      "location": "Belgium-Mons",
+      "deadline": "06-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G8",
+      "first_seen": "2026-11-30T17:33:08.765586+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261855",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
     {
       "job_number": "261699",
       "title": "Director of Finance/Financial Controller",
@@ -262,20 +320,6 @@
       "first_seen": "2026-11-25T19:33:39.365928+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261816",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261736",
-      "title": "Mechanical, Electrical and Plumbing (MEP) Installations Lead",
-      "location": "Belgium-Brussels",
-      "deadline": "29-Nov-2026, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-11-10T15:24:23.362061+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261736",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -631,20 +675,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261799",
-      "title": "TEMPORARY STAFF: ACO Fund Manager",
-      "location": "Belgium-Mons",
-      "deadline": "29-Nov-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G12",
-      "first_seen": "2026-11-25T19:33:39.365928+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261799",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261813",
       "title": "Technician (Climate Control – Air Conditioning)",
       "location": "Netherlands-Brunssum",
@@ -729,5 +759,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-11-29T15:28:27.643211+00:00"
+  "generated_at": "2026-11-30T17:33:33.454989+00:00"
 }
