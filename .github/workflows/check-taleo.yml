@@ -31,17 +31,13 @@ jobs:
           H=$((10#$H))
           RUN=true
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "0 6 * * 1" ]; then
-            AGE=$(python3 - <<'PY'
-          import json, time
-          from datetime import datetime
-          try:
-              g = json.load(open("docs/jobs.json"))["generated_at"]
-              print(int(time.time() - datetime.fromisoformat(g).timestamp()))
-          except Exception:
-              print(999999)
-          PY
-          )
-            echo "Heure Belgique : ${H}h — dernier run il y a ${AGE}s"
+            LAST=$(jq -r '.generated_at // empty' docs/jobs.json 2>/dev/null || true)
+            if [ -n "$LAST" ]; then
+              AGE=$(( $(date +%s) - $(date -d "$LAST" +%s) ))
+            else
+              AGE=999999
+            fi
+            echo "Heure Belgique : ${H}h, dernier run il y a ${AGE}s"
             if [ "$H" -lt 8 ] || [ "$H" -gt 20 ]; then RUN=false; fi
             if [ "$AGE" -lt 9000 ]; then RUN=false; fi
           fi
