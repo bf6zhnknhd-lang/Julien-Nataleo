@@ -1,30 +1,105 @@
 {
-  "total": 53,
+  "total": 59,
   "jobs": [
     {
-      "job_number": "261817",
-      "title": "Senior Technician (Digital Communications Services)",
+      "job_number": "261612",
+      "title": "Staff Officer (Treasury & Accounting Operations)",
       "location": "United States of America-Norfolk",
-      "deadline": "15-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-12-01T08:57:03.733167+00:00",
+      "deadline": "11-Dec-2026, 10:59:00 PM",
+      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
+      "salary": "10,723.43US Dollar (USD) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261612",
+      "is_new": true,
+      "match_score": 3,
+      "matched_keywords": [
+        "accounting",
+        "treasury"
+      ]
+    },
+    {
+      "job_number": "261863",
+      "title": "TEMPORARY POST - Requirements Manager (Purchasing & Contracting)",
+      "location": "Belgium-Mons",
+      "deadline": "07-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
+      "salary": "6,934.59Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261863",
+      "is_new": true,
+      "match_score": 2,
+      "matched_keywords": [
+        "contracting"
+      ]
+    },
+    {
+      "job_number": "261868",
+      "title": "Division Head (Resources & Management)",
+      "location": "Poland-Bydgoszcz",
+      "deadline": "22-Dec-2026, 10:59:00 PM",
+      "org": "Joint Analysis, Training and Education Centre (JATEC)",
+      "grade": "NATO Grade G20",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261817",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261868",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
     },
     {
-      "job_number": "261832",
-      "title": "TEMPORARY POST - Analyst",
-      "location": "Belgium-Mons",
-      "deadline": "06-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-12-01T08:57:03.733167+00:00",
+      "job_number": "261583",
+      "title": "Head, Service Operations Branch",
+      "location": "Norway-Bodo",
+      "deadline": "15-Dec-2026, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261832",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261583",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261829",
+      "title": "Network Engineer (Project Post)",
+      "location": "Belgium-Brussels",
+      "deadline": "09-Jan-2027, 10:59:00 PM",
+      "org": "Battlefield Information Collection and Exploitation System (BICES)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261829",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261864",
+      "title": "Public Affairs Staff Officer",
+      "location": "Italy-La Spezia",
+      "deadline": "07-Jan-2027, 10:59:00 PM",
+      "org": "Centre for Maritime Research and Experimentation (CMRE)",
+      "grade": "NATO Grade G10-G12",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261864",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261867",
+      "title": "Staff Assistant (Business Continuity)",
+      "location": "United States of America-Norfolk",
+      "deadline": "22-Dec-2026, 10:59:00 PM",
+      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-02T10:45:38.683003+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261867",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -136,20 +211,6 @@
       "first_seen": "2026-11-22T21:35:12.615007+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261810",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261679",
-      "title": "CAPACITY DEVELOPMENT MEDICAL TRAINER",
-      "location": "Italy-Naples",
-      "deadline": "01-Dec-2026, 10:59:00 PM",
-      "org": "Joint Force Command Naples (JFCNP)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-10-15T11:22:02.349177+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261679",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -366,7 +427,7 @@
     },
     {
       "job_number": "261794",
-      "title": "Principal Account Manager – G20 Talent Pipeline",
+      "title": "Principal Account Manager - Multiple Posts Available",
       "location": "Belgium-Brussels, United States of America-Norfolk, Belgium-Mons",
       "deadline": "06-Dec-2026, 10:59:00 PM",
       "org": "NATO Communications and Information Agency (NCIA)",
@@ -444,6 +505,20 @@
       "first_seen": "2026-11-27T16:32:59.762437+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261815",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261817",
+      "title": "Senior Technician (Digital Communications Services)",
+      "location": "United States of America-Norfolk",
+      "deadline": "15-Dec-2026, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-01T08:57:03.733167+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261817",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -617,6 +692,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261832",
+      "title": "TEMPORARY POST - Analyst",
+      "location": "Belgium-Mons",
+      "deadline": "06-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-01T08:57:03.733167+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261832",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261787",
       "title": "TEMPORARY POST - Civil Engineer",
       "location": "Belgium-Mons",
@@ -757,5 +846,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-01T08:57:21.617978+00:00"
+  "generated_at": "2026-12-02T10:46:02.914888+00:00"
 }

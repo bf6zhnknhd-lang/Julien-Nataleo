@@ -87,6 +87,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
   },
+  "261863": {
+    "title": "TEMPORARY POST - Requirements Manager (Purchasing & Contracting)",
+    "location": "Belgium-Mons",
+    "deadline": "07-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261757": {
     "title": "TEMPORARY POST - Red Intel BSO Collator",
     "location": "Belgium-Mons",
@@ -142,6 +150,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G10",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
+  },
+  "261612": {
+    "title": "Staff Officer (Treasury & Accounting Operations)",
+    "location": "United States of America-Norfolk",
+    "deadline": "11-Dec-2026, 10:59:00 PM",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
   },
   "261494": {
     "title": "Staff Officer (Targeting Support) - NATO 2030",
@@ -207,6 +223,14 @@
     "grade": "NATO Grade G17",
     "first_seen": "2026-11-05T15:09:29.305280+00:00"
   },
+  "261867": {
+    "title": "Staff Assistant (Business Continuity)",
+    "location": "United States of America-Norfolk",
+    "deadline": "22-Dec-2026, 10:59:00 PM",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261847": {
     "title": "Splunk Administrator",
     "location": "Belgium-Mons",
@@ -247,6 +271,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-23T14:25:17.729991+00:00"
   },
+  "261864": {
+    "title": "Public Affairs Staff Officer",
+    "location": "Italy-La Spezia",
+    "deadline": "07-Jan-2027, 10:59:00 PM",
+    "org": "Centre for Maritime Research and Experimentation (CMRE)",
+    "grade": "NATO Grade G10-G12",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261744": {
     "title": "Project Coordinator",
     "location": "CA-Halifax",
@@ -280,7 +312,7 @@
     "first_seen": "2026-10-19T06:18:59.269605+00:00"
   },
   "261794": {
-    "title": "Principal Account Manager – G20 Talent Pipeline",
+    "title": "Principal Account Manager - Multiple Posts Available",
     "location": "Belgium-Brussels, United States of America-Norfolk, Belgium-Mons",
     "deadline": "06-Dec-2026, 10:59:00 PM",
     "org": "NATO Communications and Information Agency (NCIA)",
@@ -319,6 +351,14 @@
     "grade": "NATO Grade G17",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
   },
+  "261829": {
+    "title": "Network Engineer (Project Post)",
+    "location": "Belgium-Brussels",
+    "deadline": "09-Jan-2027, 10:59:00 PM",
+    "org": "Battlefield Information Collection and Exploitation System (BICES)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261764": {
     "title": "NATO Senior Mentor Programme OPR/Programme Officer",
     "location": "Belgium-Mons",
@@ -351,6 +391,14 @@
     "grade": "Unclassified",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
   },
+  "261583": {
+    "title": "Head, Service Operations Branch",
+    "location": "Norway-Bodo",
+    "deadline": "15-Dec-2026, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261834": {
     "title": "Head of Procurement",
     "location": "Belgium-Brussels",
@@ -375,6 +423,14 @@
     "grade": "NATO Grade G17",
     "first_seen": "2026-11-03T14:32:08.025191+00:00"
   },
+  "261868": {
+    "title": "Division Head (Resources & Management)",
+    "location": "Poland-Bydgoszcz",
+    "deadline": "22-Dec-2026, 10:59:00 PM",
+    "org": "Joint Analysis, Training and Education Centre (JATEC)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
   "261458": {
     "title": "Cyber Security Engineer (Cryptography)",
     "location": "Belgium-Mons",
@@ -398,14 +454,6 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G23",
     "first_seen": "2026-11-25T19:33:39.365928+00:00"
-  },
-  "261679": {
-    "title": "CAPACITY DEVELOPMENT MEDICAL TRAINER",
-    "location": "Italy-Naples",
-    "deadline": "01-Dec-2026, 10:59:00 PM",
-    "org": "Joint Force Command Naples (JFCNP)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-10-15T11:22:02.349177+00:00"
   },
   "261810": {
     "title": "Assistants (NATO Office of Security) (2 posts)",

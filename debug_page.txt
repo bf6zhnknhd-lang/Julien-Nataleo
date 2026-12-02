@@ -7,7 +7,7 @@ My Job Cart|Sign In
 Job SearchMy Jobpage
 Search|Advanced Search|All Jobs
 Jobs available in:
-English (53)
+English (59)
 French (7)
 	
 
@@ -163,7 +163,7 @@ Multiple selections
 You can search for jobs in more than one job field, location and organization. After selecting a value in one of these fields, click "Add..." and make another selection.
 
 Beginning of the main content section.
-Search Results (53 jobs found)
+Search Results (59 jobs found)
 Results per page
 5
 10
@@ -177,10 +177,64 @@ Location (Ascending Order)
 Location (Descending Order)
 
 	
-CAPACITY DEVELOPMENT MEDICAL TRAINER 
-Job Number: 261679 - Italy-Naples
-Application Deadline: 01-Dec-2026, 10:59:00 PM  
-NATO Body: Joint Force Command Naples (JFCNP) - Grade: NATO Grade G15
+Head of Procurement 
+Job Number: 261834 - Belgium-Brussels
+Application Deadline: 03-Jan-2027, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G22
+Apply|Add to My Job Cart
+
+ 
+
+	
+Head (Staff Mess/Dining Facility) 
+Job Number: 261776 - United States of America-Norfolk
+Application Deadline: 07-Dec-2026, 10:59:00 PM  
+NATO Body: Headquarters Supreme Allied Commander Transformation (HQ SACT) - Grade: NATO Grade G10
+Apply|Add to My Job Cart
+
+ 
+
+	
+Economic Analyst 
+Job Number: 261722 - Türkiye-Izmir
+Application Deadline: 03-Dec-2026, 10:59:00 PM  
+NATO Body: Headquarters Allied Land Command (HQ LANDCOM) - Grade: NATO Grade G17
+Apply|Add to My Job Cart
+
+ 
+
+	
+Division Head (Resources & Management) 
+Job Number: 261868 - Poland-Bydgoszcz
+Application Deadline: 22-Dec-2026, 10:59:00 PM  
+NATO Body: Joint Analysis, Training and Education Centre (JATEC) - Grade: NATO Grade G20
+Apply|Add to My Job Cart
+
+ 
+
+	
+Cyber Security Engineer (Cryptography) 
+Job Number: 261458 - Belgium-Mons
+Application Deadline: 14-Dec-2026, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G17
+Apply|Add to My Job Cart
+
+ 
+
+	
+Conference Services Technician - Local Wage Rate 
+Job Number: 261773 - Netherlands-Brunssum
+Application Deadline: 03-Jan-2027, 10:59:00 PM  
+NATO Body: Joint Force Command Brunssum (JFCBS) - Grade: LWR
+Apply|Add to My Job Cart
+
+ 
+
+	
+Chief Data Officer 
+Job Number: 261845 - Belgium-Brussels
+Application Deadline: 03-Jan-2027, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G23
 Apply|Add to My Job Cart
 
  
