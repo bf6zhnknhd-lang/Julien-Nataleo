@@ -199,6 +199,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-11T21:43:22.804459+00:00"
   },
+  "261873": {
+    "title": "Staff Officer (Exercise Coordination & Alignment)",
+    "location": "United States of America-Norfolk",
+    "deadline": "23-Dec-2026, 10:59:00 PM",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-02T20:40:03.419205+00:00"
+  },
   "261798": {
     "title": "Staff Officer (E&IT Analysis & Development)",
     "location": "United States of America-Norfolk",
@@ -270,6 +278,14 @@
     "org": "Joint Force Command Naples (JFCNP)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-23T14:25:17.729991+00:00"
+  },
+  "261747": {
+    "title": "Section Head (Budget) / Deputy Head (BUDFIN)",
+    "location": "United States of America-Norfolk",
+    "deadline": "08-Dec-2026, 10:59:00 PM",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-12-02T20:40:03.419205+00:00"
   },
   "261864": {
     "title": "Public Affairs Staff Officer",

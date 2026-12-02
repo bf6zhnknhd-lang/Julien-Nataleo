@@ -7,7 +7,7 @@ My Job Cart|Sign In
 Job SearchMy Jobpage
 Search|Advanced Search|All Jobs
 Jobs available in:
-English (59)
+English (61)
 French (7)
 	
 
@@ -163,7 +163,7 @@ Multiple selections
 You can search for jobs in more than one job field, location and organization. After selecting a value in one of these fields, click "Add..." and make another selection.
 
 Beginning of the main content section.
-Search Results (59 jobs found)
+Search Results (61 jobs found)
 Results per page
 5
 10
@@ -175,6 +175,24 @@ Job Title (Ascending Order)
 Job Title (Descending Order)
 Location (Ascending Order)
 Location (Descending Order)
+
+	
+Internship Human Resources 
+Job Number: 261740 - France-Paris
+Application Deadline: 13-Dec-2026, 10:59:00 PM  
+NATO Body: Collaboration Support Office (CSO) - Grade: Unclassified
+Apply|Add to My Job Cart
+
+ 
+
+	
+Head, Service Operations Branch 
+Job Number: 261583 - Norway-Bodo
+Application Deadline: 15-Dec-2026, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G17
+Apply|Add to My Job Cart
+
+ 
 
 	
 Head of Procurement 
