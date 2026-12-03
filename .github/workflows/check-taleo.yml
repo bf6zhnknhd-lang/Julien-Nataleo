@@ -2,10 +2,10 @@ name: Check NATO Taleo jobs
 
 on:
   schedule:
-    # Déclenché toutes les heures (UTC 6h-19h). L'étape "Garde horaire" ne laisse
-    # passer qu'un run toutes les ~3 h, entre 8h et 20h heure de Belgique, rien la nuit.
-    # Robuste aux retards de GitHub et à l'heure d'été/hiver.
-    - cron: "7 6-19 * * *"
+    # GitHub abandonne beaucoup de déclenchements planifiés. On en demande donc
+    # beaucoup (toutes les ~10 min, de 6h à 19h UTC) ; l'étape "Garde horaire"
+    # n'exécute le bot qu'une fois toutes les ~3 h, entre 8h et 20h heure de Belgique.
+    - cron: "3,13,23,33,43,53 6-19 * * *"
     # Résumé hebdomadaire (lundi matin)
     - cron: "0 6 * * 1"
   workflow_dispatch:
@@ -39,7 +39,7 @@ jobs:
             fi
             echo "Heure Belgique : ${H}h, dernier run il y a ${AGE}s"
             if [ "$H" -lt 8 ] || [ "$H" -gt 20 ]; then RUN=false; fi
-            if [ "$AGE" -lt 9000 ]; then RUN=false; fi
+            if [ "$AGE" -lt 10200 ]; then RUN=false; fi
           fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
           echo "Exécution : $RUN"
