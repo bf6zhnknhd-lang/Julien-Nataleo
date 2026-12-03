@@ -82,7 +82,7 @@
   "261774": {
     "title": "TEMPORARY POST - Staff Officer (Contracting)",
     "location": "Belgium-Mons",
-    "deadline": "04-Dec-2026, 10:59:00 PM",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
@@ -122,7 +122,7 @@
   "261787": {
     "title": "TEMPORARY POST - Civil Engineer",
     "location": "Belgium-Mons",
-    "deadline": "04-Dec-2026, 10:59:00 PM",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G17",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
@@ -358,14 +358,6 @@
     "org": "NATO International Staff (NATO IS)",
     "grade": "NATO Grade G17-G20",
     "first_seen": "2026-11-17T16:12:43.251198+00:00"
-  },
-  "261785": {
-    "title": "Officer, Governance Analytics & Assurance",
-    "location": "Belgium-Brussels",
-    "deadline": "02-Dec-2026, 10:59:00 PM",
-    "org": "NATO International Staff (NATO IS)",
-    "grade": "NATO Grade G17",
-    "first_seen": "2026-11-22T21:35:12.615007+00:00"
   },
   "261829": {
     "title": "Network Engineer (Project Post)",
