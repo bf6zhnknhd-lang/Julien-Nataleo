@@ -1,6 +1,36 @@
 {
-  "total": 60,
+  "total": 62,
   "jobs": [
+    {
+      "job_number": "261857",
+      "title": "Branch Head (Budget)",
+      "location": "Netherlands-Brunssum",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Brunssum (JFCBS)",
+      "grade": "NATO Grade G20",
+      "first_seen": "2026-12-03T20:29:45.061580+00:00",
+      "salary": "10,894.05Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261857",
+      "is_new": true,
+      "match_score": 3,
+      "matched_keywords": [
+        "budget"
+      ]
+    },
+    {
+      "job_number": "261688",
+      "title": "Senior Coordination Officer",
+      "location": "Belgium-Mons",
+      "deadline": "02-Jan-2027, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-03T20:29:45.061580+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261688",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
     {
       "job_number": "261699",
       "title": "Director of Finance/Financial Controller",
@@ -862,5 +892,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-03T08:58:00.486204+00:00"
+  "generated_at": "2026-12-03T20:30:17.624541+00:00"
 }
