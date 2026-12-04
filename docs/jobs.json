@@ -1,30 +1,16 @@
 {
-  "total": 60,
+  "total": 61,
   "jobs": [
     {
-      "job_number": "261880",
-      "title": "Coordinator, Risk Resilience Information Management",
-      "location": "Italy-La Spezia",
-      "deadline": "07-Jan-2027, 10:59:00 PM",
-      "org": "Centre for Maritime Research and Experimentation (CMRE)",
+      "job_number": "261871",
+      "title": "Principal Technician (Cyber Operator)",
+      "location": "Belgium-Mons",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
       "grade": "NATO Grade G12",
-      "first_seen": "2026-12-04T10:02:21.484348+00:00",
+      "first_seen": "2026-12-04T18:54:45.350389+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261880",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261877",
-      "title": "Information Knowledge Management (IKM) Assistant",
-      "location": "Italy-La Spezia",
-      "deadline": "07-Jan-2027, 10:59:00 PM",
-      "org": "Centre for Maritime Research and Experimentation (CMRE)",
-      "grade": "NATO Grade G10-G12",
-      "first_seen": "2026-12-04T10:02:21.484348+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261877",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261871",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -216,6 +202,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261880",
+      "title": "Coordinator, Risk Resilience Information Management",
+      "location": "Italy-La Spezia",
+      "deadline": "07-Jan-2027, 10:59:00 PM",
+      "org": "Centre for Maritime Research and Experimentation (CMRE)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-04T10:02:21.484348+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261880",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261458",
       "title": "Cyber Security Engineer (Cryptography)",
       "location": "Belgium-Mons",
@@ -295,6 +295,20 @@
       "first_seen": "2026-12-02T10:45:38.683003+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261583",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261877",
+      "title": "Information Knowledge Management (IKM) Assistant",
+      "location": "Italy-La Spezia",
+      "deadline": "07-Jan-2027, 10:59:00 PM",
+      "org": "Centre for Maritime Research and Experimentation (CMRE)",
+      "grade": "NATO Grade G10-G12",
+      "first_seen": "2026-12-04T10:02:21.484348+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261877",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -860,5 +874,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-04T10:02:50.962408+00:00"
+  "generated_at": "2026-12-04T18:55:11.095559+00:00"
 }
