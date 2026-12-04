@@ -2293,5 +2293,57 @@
     "was_match": false,
     "matched_keywords": [],
     "removed_at": "2026-12-03T08:57:30.886768+00:00"
+  },
+  {
+    "job_number": "261722",
+    "title": "Economic Analyst",
+    "location": "Türkiye-Izmir",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261722",
+    "org": "Headquarters Allied Land Command (HQ LANDCOM)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-11-03T14:32:08.025191+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-04T10:02:21.484931+00:00"
+  },
+  {
+    "job_number": "261764",
+    "title": "NATO Senior Mentor Programme OPR/Programme Officer",
+    "location": "Belgium-Mons",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261764",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-12T15:45:21.319971+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-04T10:02:21.484931+00:00"
+  },
+  {
+    "job_number": "261790",
+    "title": "Officer, Strategy and Performance Integration",
+    "location": "Belgium-Brussels",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261790",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-11-22T21:35:12.615007+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-04T10:02:21.484931+00:00"
+  },
+  {
+    "job_number": "261699",
+    "title": "Director of Finance/Financial Controller",
+    "location": "Italy-Naples",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261699",
+    "org": "Joint Force Command Naples (JFCNP)",
+    "grade": "NATO Grade G22",
+    "first_seen": "2026-11-16T14:06:30.731792+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "financial",
+      "finance",
+      "controller"
+    ],
+    "removed_at": "2026-12-04T10:02:21.484931+00:00"
   }
 ]
