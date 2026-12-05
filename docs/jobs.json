@@ -2,20 +2,6 @@
   "total": 61,
   "jobs": [
     {
-      "job_number": "261871",
-      "title": "Principal Technician (Cyber Operator)",
-      "location": "Belgium-Mons",
-      "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G12",
-      "first_seen": "2026-12-04T18:54:45.350389+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261871",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261823",
       "title": "Senior assistant (Finance and Accounting) - 2 posts",
       "location": "Italy-Poggio Renatico",
@@ -435,6 +421,20 @@
       "first_seen": "2026-11-17T16:12:43.251198+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261768",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261871",
+      "title": "Principal Technician (Cyber Operator)",
+      "location": "Belgium-Mons",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-04T18:54:45.350389+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261871",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -874,5 +874,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-04T18:55:11.095559+00:00"
+  "generated_at": "2026-12-05T15:15:56.569679+00:00"
 }
