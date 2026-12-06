@@ -1,5 +1,5 @@
 {
-  "total": 61,
+  "total": 60,
   "jobs": [
     {
       "job_number": "261823",
@@ -261,7 +261,7 @@
       "job_number": "261801",
       "title": "Head, Defence Advisory Section - NRU",
       "location": "Ukraine-Kyiv, Belgium-Brussels",
-      "deadline": "06-Dec-2026, 10:59:00 PM",
+      "deadline": "13-Dec-2026, 10:59:00 PM",
       "org": "NATO International Staff (NATO IS)",
       "grade": "NATO Grade G22",
       "first_seen": "2026-11-22T21:35:12.615007+00:00",
@@ -762,20 +762,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261757",
-      "title": "TEMPORARY POST - Red Intel BSO Collator",
-      "location": "Belgium-Mons",
-      "deadline": "05-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G11",
-      "first_seen": "2026-11-30T17:33:08.765586+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261757",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261855",
       "title": "TEMPORARY POST: PROOFREADER",
       "location": "Belgium-Mons",
@@ -874,5 +860,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-05T15:15:56.569679+00:00"
+  "generated_at": "2026-12-06T15:18:53.619094+00:00"
 }

@@ -2,7 +2,7 @@
   "261801": {
     "title": "Head, Defence Advisory Section - NRU",
     "location": "Ukraine-Kyiv, Belgium-Brussels",
-    "deadline": "06-Dec-2026, 10:59:00 PM",
+    "deadline": "13-Dec-2026, 10:59:00 PM",
     "org": "NATO International Staff (NATO IS)",
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
@@ -86,14 +86,6 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-02T10:45:38.683003+00:00"
-  },
-  "261757": {
-    "title": "TEMPORARY POST - Red Intel BSO Collator",
-    "location": "Belgium-Mons",
-    "deadline": "05-Dec-2026, 10:59:00 PM",
-    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-    "grade": "NATO Grade G11",
-    "first_seen": "2026-11-30T17:33:08.765586+00:00"
   },
   "261861": {
     "title": "TEMPORARY POST - OSINT Infrastructure Analyst",
