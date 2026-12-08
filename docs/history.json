@@ -2477,5 +2477,94 @@
     "was_match": false,
     "matched_keywords": [],
     "removed_at": "2026-12-07T17:43:25.609989+00:00"
+  },
+  {
+    "job_number": "261768",
+    "title": "Principal Product Manager (Multiple Posts Available) - Brussels and The Hague",
+    "location": "Belgium-Brussels, Netherlands-The Hague",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261768",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-11-17T16:12:43.251198+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261777",
+    "title": "Medical Architecture SME/Deputy Branch Head",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261777",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-11-16T14:06:30.731792+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261823",
+    "title": "Senior assistant (Finance and Accounting) - 2 posts",
+    "location": "Italy-Poggio Renatico",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261823",
+    "org": "Joint Force Command Naples (JFCNP)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-23T14:25:17.729991+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "finance",
+      "accounting"
+    ],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261798",
+    "title": "Staff Officer (E&IT Analysis & Development)",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261798",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G15-G17",
+    "first_seen": "2026-11-17T16:12:43.251198+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261776",
+    "title": "Head (Staff Mess/Dining Facility)",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261776",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-11-16T14:06:30.731792+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261863",
+    "title": "TEMPORARY POST - Requirements Manager (Purchasing & Contracting)",
+    "location": "Belgium-Mons",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261863",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "contracting"
+    ],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261778",
+    "title": "Programme Director (Medical Support)",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261778",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-11-16T14:06:30.731792+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-08T18:56:25.642455+00:00"
   }
 ]

@@ -1,78 +1,35 @@
 {
-  "total": 54,
+  "total": 49,
   "jobs": [
     {
-      "job_number": "261869",
-      "title": "Officer, Digital Backbone CIS and Cyber Security",
-      "location": "Belgium-Brussels",
-      "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "NATO Grade G20",
-      "first_seen": "2026-12-07T17:43:25.609195+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261869",
+      "job_number": "261836",
+      "title": "TEMPORARY POST - Staff Assistant (Support Travel Clerk)",
+      "location": "Belgium-Mons",
+      "deadline": "13-Dec-2026, 10:59:00 PM",
+      "org": "NATO CIS Group (NCISG)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-08T18:56:25.641945+00:00",
+      "salary": "4,738.84Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261836",
       "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261790",
-      "title": "Officer, Strategy and Performance Integration",
-      "location": "Belgium-Brussels",
-      "deadline": "09-Dec-2026, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-12-07T17:43:25.609195+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261790",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261883",
-      "title": "Staff Assistant (Secretariat/Registry & Services)",
-      "location": "United States of America-Norfolk",
-      "deadline": "28-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G8",
-      "first_seen": "2026-12-07T17:43:25.609195+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261883",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261884",
-      "title": "Temporary Staff (MARCOM)",
-      "location": "United Kingdom-Northwood",
-      "deadline": "11-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Allied Maritime Command (HQ MARCOM)",
-      "grade": "TEMP",
-      "first_seen": "2026-12-07T17:43:25.609195+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261884",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261823",
-      "title": "Senior assistant (Finance and Accounting) - 2 posts",
-      "location": "Italy-Poggio Renatico",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Joint Force Command Naples (JFCNP)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-11-23T14:25:17.729991+00:00",
-      "salary": "5,879.00Euro (EUR) Monthly",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261823",
-      "is_new": false,
-      "match_score": 4,
+      "match_score": 1,
       "matched_keywords": [
-        "finance",
-        "accounting"
+        "travel"
       ]
+    },
+    {
+      "job_number": "261881",
+      "title": "Occupational Medical Advisor",
+      "location": "Belgium-Mons",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-08T18:56:25.641945+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261881",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
     },
     {
       "job_number": "261857",
@@ -156,24 +113,8 @@
       ]
     },
     {
-      "job_number": "261863",
-      "title": "TEMPORARY POST - Requirements Manager (Purchasing & Contracting)",
-      "location": "Belgium-Mons",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-02T10:45:38.683003+00:00",
-      "salary": "6,934.59Euro (EUR) Monthly",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261863",
-      "is_new": false,
-      "match_score": 2,
-      "matched_keywords": [
-        "contracting"
-      ]
-    },
-    {
       "job_number": "261774",
-      "title": "TEMPORARY POST - Staff Officer (Contracting)",
+      "title": "TEMPORARY POST - Staff Officer (Contracting)- SOFCOM",
       "location": "Belgium-Mons",
       "deadline": "03-Jan-2027, 10:59:00 PM",
       "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
@@ -286,20 +227,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261776",
-      "title": "Head (Staff Mess/Dining Facility)",
-      "location": "United States of America-Norfolk",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-11-16T14:06:30.731792+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261776",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261801",
       "title": "Head, Defence Advisory Section - NRU",
       "location": "Ukraine-Kyiv, Belgium-Brussels",
@@ -370,20 +297,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261777",
-      "title": "Medical Architecture SME/Deputy Branch Head",
-      "location": "United States of America-Norfolk",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G20",
-      "first_seen": "2026-11-16T14:06:30.731792+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261777",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261829",
       "title": "Network Engineer (Project Post)",
       "location": "Belgium-Brussels",
@@ -393,6 +306,20 @@
       "first_seen": "2026-12-02T10:45:38.683003+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261829",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261869",
+      "title": "Officer, Digital Backbone CIS and Cyber Security",
+      "location": "Belgium-Brussels",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G17-G20",
+      "first_seen": "2026-12-07T17:43:25.609195+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261869",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -412,6 +339,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261790",
+      "title": "Officer, Strategy and Performance Integration",
+      "location": "Belgium-Brussels",
+      "deadline": "09-Dec-2026, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-07T17:43:25.609195+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261790",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261822",
       "title": "Political Advisor",
       "location": "Türkiye-Izmir",
@@ -426,20 +367,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261768",
-      "title": "Principal Product Manager (Multiple Posts Available) - Brussels and The Hague",
-      "location": "Belgium-Brussels, Netherlands-The Hague",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G20",
-      "first_seen": "2026-11-17T16:12:43.251198+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261768",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261871",
       "title": "Principal Technician (Cyber Operator)",
       "location": "Belgium-Mons",
@@ -449,20 +376,6 @@
       "first_seen": "2026-12-04T18:54:45.350389+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261871",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261778",
-      "title": "Programme Director (Medical Support)",
-      "location": "United States of America-Norfolk",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-11-16T14:06:30.731792+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261778",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -566,6 +479,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261883",
+      "title": "Staff Assistant (Secretariat/Registry & Services)",
+      "location": "United States of America-Norfolk",
+      "deadline": "28-Dec-2026, 10:59:00 PM",
+      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+      "grade": "NATO Grade G8",
+      "first_seen": "2026-12-07T17:43:25.609195+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261883",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261727",
       "title": "Staff Officer (Database Management)",
       "location": "Italy-Poggio Renatico",
@@ -575,20 +502,6 @@
       "first_seen": "2026-11-17T16:12:43.251198+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261727",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261798",
-      "title": "Staff Officer (E&IT Analysis & Development)",
-      "location": "United States of America-Norfolk",
-      "deadline": "07-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G15-G17",
-      "first_seen": "2026-11-17T16:12:43.251198+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261798",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -679,7 +592,7 @@
     },
     {
       "job_number": "261787",
-      "title": "TEMPORARY POST - Civil Engineer",
+      "title": "TEMPORARY POST - Civil Engineer- SOFCOM",
       "location": "Belgium-Mons",
       "deadline": "03-Jan-2027, 10:59:00 PM",
       "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
@@ -715,6 +628,20 @@
       "first_seen": "2026-10-06T11:06:45.981458+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=250739",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261884",
+      "title": "Temporary Staff (MARCOM)",
+      "location": "United Kingdom-Northwood",
+      "deadline": "11-Dec-2026, 10:59:00 PM",
+      "org": "Headquarters Allied Maritime Command (HQ MARCOM)",
+      "grade": "TEMP",
+      "first_seen": "2026-12-07T17:43:25.609195+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261884",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -776,5 +703,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-07T17:43:51.772230+00:00"
+  "generated_at": "2026-12-08T18:56:50.820674+00:00"
 }
