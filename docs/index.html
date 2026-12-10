@@ -9,6 +9,8 @@
 <meta name="theme-color" content="#0a1628">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.png">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
 <title>Taleo NATO</title>
 <style>
   :root { color-scheme: dark; }
@@ -186,7 +188,7 @@ async function triggerRefresh() {
 }
 
 async function load() {
-  const res = await fetch('jobs.json?_=' + Date.now());
+  const res = await fetch('jobs.json?_=' + Date.now(), { cache: 'no-store' });
   const data = await res.json();
   window.__jobs = data;
   let upd = '';
@@ -212,7 +214,8 @@ async function load() {
     badge.style.display = 'inline-block';
   }
 
-  render('new');
+  const active = document.querySelector('.tab.active');
+  render(active ? active.dataset.tab : 'new');
 }
 
 function fmtDate(iso) {
@@ -381,11 +384,11 @@ function render(tab) {
   document.getElementById('statsBox').style.display = (tab === 'stats') ? 'block' : 'none';
 
   if (tab === 'stats') {
-    fetch('history_stats.json?_=' + Date.now()).then(r => r.json()).then(renderStats).catch(() => renderStats([]));
+    fetch('history_stats.json?_=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(renderStats).catch(() => renderStats([]));
     return;
   }
   if (tab === 'history') {
-    fetch('history.json?_=' + Date.now()).then(r => r.json()).then(renderHistory).catch(() => renderHistory([]));
+    fetch('history.json?_=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(renderHistory).catch(() => renderHistory([]));
     return;
   }
 
@@ -412,6 +415,18 @@ document.querySelectorAll('.tab').forEach(tab => {
 document.getElementById('search').addEventListener('input', () => render('all'));
 
 load();
+
+// Recharge les données quand on revient dans l'app (écran d'accueil iPhone)
+let __lastLoad = Date.now();
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && Date.now() - __lastLoad > 30000) {
+    __lastLoad = Date.now();
+    load().catch(() => {});
+  }
+});
+window.addEventListener('pageshow', e => {
+  if (e.persisted) { __lastLoad = Date.now(); load().catch(() => {}); }
+});
 </script>
 </body>
 </html>
