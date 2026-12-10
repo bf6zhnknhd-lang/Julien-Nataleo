@@ -7,8 +7,8 @@ My Job Cart|Sign In
 Job SearchMy Jobpage
 Search|Advanced Search|All Jobs
 Jobs available in:
-English (49)
-French (6)
+English (50)
+French (5)
 	
 
 
@@ -163,7 +163,7 @@ Multiple selections
 You can search for jobs in more than one job field, location and organization. After selecting a value in one of these fields, click "Add..." and make another selection.
 
 Beginning of the main content section.
-Search Results (49 jobs found)
+Search Results (50 jobs found)
 Results per page
 5
 10
@@ -175,6 +175,15 @@ Job Title (Ascending Order)
 Job Title (Descending Order)
 Location (Ascending Order)
 Location (Descending Order)
+
+	
+Senior Technician (Digital Communications Services) 
+Job Number: 261817 - United States of America-Norfolk
+Application Deadline: 15-Dec-2026, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G10
+Apply|Add to My Job Cart
+
+ 
 
 	
 Senior Cyber Security Engineer (Linux) 
@@ -190,15 +199,6 @@ Senior Coordination Officer 
 Job Number: 261688 - Belgium-Mons
 Application Deadline: 02-Jan-2027, 10:59:00 PM  
 NATO Body: Supreme Headquarters Allied Powers Europe (SHAPE) - Grade: NATO Grade G15
-Apply|Add to My Job Cart
-
- 
-
-	
-Section Head (Budget) / Deputy Head (BUDFIN) 
-Job Number: 261747 - United States of America-Norfolk
-Application Deadline: 08-Dec-2026, 10:59:00 PM  
-NATO Body: Headquarters Supreme Allied Commander Transformation (HQ SACT) - Grade: NATO Grade G20
 Apply|Add to My Job Cart
 
  
@@ -231,15 +231,6 @@ Apply|Add to My Job Cart
  
 
 	
-Officer, Strategy and Performance Integration 
-Job Number: 261790 - Belgium-Brussels
-Application Deadline: 09-Dec-2026, 10:59:00 PM  
-NATO Body: NATO International Staff (NATO IS) - Grade: NATO Grade G17
-Apply|Add to My Job Cart
-
- 
-
-	
 Officer, Intelligence-related Capabilities  
 Job Number: 261667 - Belgium-Brussels
 Application Deadline: 13-Dec-2026, 10:59:00 PM  
@@ -267,19 +258,19 @@ Apply|Add to My Job Cart
  
 
 	
-Network Engineer (Project Post) 
-Job Number: 261829 - Belgium-Brussels
-Application Deadline: 09-Jan-2027, 10:59:00 PM  
-NATO Body: Battlefield Information Collection and Exploitation System (BICES) - Grade: NATO Grade G15
+Nurse 
+Job Number: 261878 - Belgium-Mons
+Application Deadline: 17-Jan-2027, 10:59:00 PM  
+NATO Body: Supreme Headquarters Allied Powers Europe (SHAPE) - Grade: NATO Grade G12
 Apply|Add to My Job Cart
 
  
 
 	
-Investigator 
-Job Number: 261816 - Belgium-Brussels
-Application Deadline: 08-Dec-2026, 10:59:00 PM  
-NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G15
+Network Engineer (Project Post) 
+Job Number: 261829 - Belgium-Brussels
+Application Deadline: 09-Jan-2027, 10:59:00 PM  
+NATO Body: Battlefield Information Collection and Exploitation System (BICES) - Grade: NATO Grade G15
 Apply|Add to My Job Cart
 
  
@@ -325,6 +316,24 @@ Division Head (Resources & Management) 
 Job Number: 261868 - Poland-Bydgoszcz
 Application Deadline: 22-Dec-2026, 10:59:00 PM  
 NATO Body: Joint Analysis, Training and Education Centre (JATEC) - Grade: NATO Grade G20
+Apply|Add to My Job Cart
+
+ 
+
+	
+Cybersecurity Lead 
+Job Number: 261831 - United Kingdom-London
+Application Deadline: 07-Jan-2027, 10:59:00 PM  
+NATO Body: Defence Innovation Accelerator for the North Atlantic (DIANA) - Grade: NATO Grade G17
+Apply|Add to My Job Cart
+
+ 
+
+	
+Cyber Security Tool Manager 
+Job Number: 261858 - Belgium-Mons
+Application Deadline: 14-Jan-2027, 10:59:00 PM  
+NATO Body: NATO Communications and Information Agency (NCIA) - Grade: NATO Grade G15
 Apply|Add to My Job Cart
 
  

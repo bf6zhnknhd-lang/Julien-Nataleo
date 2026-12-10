@@ -2566,5 +2566,43 @@
     "was_match": false,
     "matched_keywords": [],
     "removed_at": "2026-12-08T18:56:25.642455+00:00"
+  },
+  {
+    "job_number": "261816",
+    "title": "Investigator",
+    "location": "Belgium-Brussels",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261816",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-25T19:33:39.365928+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-10T10:46:53.259400+00:00"
+  },
+  {
+    "job_number": "261790",
+    "title": "Officer, Strategy and Performance Integration",
+    "location": "Belgium-Brussels",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261790",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-07T17:43:25.609195+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-10T10:46:53.259400+00:00"
+  },
+  {
+    "job_number": "261747",
+    "title": "Section Head (Budget) / Deputy Head (BUDFIN)",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261747",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-12-02T20:40:03.419205+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "budget"
+    ],
+    "removed_at": "2026-12-10T10:46:53.259400+00:00"
   }
 ]

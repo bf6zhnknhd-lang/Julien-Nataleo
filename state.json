@@ -31,6 +31,14 @@
     "grade": "NATO Grade G2",
     "first_seen": "2026-10-06T11:06:45.981458+00:00"
   },
+  "261806": {
+    "title": "TEMPORARY STAFF: Staff Officer (Nex Gen M&S Integration)",
+    "location": "Belgium-Mons",
+    "deadline": "31-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-10T10:46:53.258855+00:00"
+  },
   "261428": {
     "title": "Temporary Staff (NATO HQ)",
     "location": "Belgium-Brussels",
@@ -215,14 +223,6 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-03T20:29:45.061580+00:00"
   },
-  "261747": {
-    "title": "Section Head (Budget) / Deputy Head (BUDFIN)",
-    "location": "United States of America-Norfolk",
-    "deadline": "08-Dec-2026, 10:59:00 PM",
-    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-    "grade": "NATO Grade G20",
-    "first_seen": "2026-12-02T20:40:03.419205+00:00"
-  },
   "261864": {
     "title": "Public Affairs Staff Officer",
     "location": "Italy-La Spezia",
@@ -246,14 +246,6 @@
     "org": "Headquarters Allied Land Command (HQ LANDCOM)",
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-24T08:33:58.461017+00:00"
-  },
-  "261790": {
-    "title": "Officer, Strategy and Performance Integration",
-    "location": "Belgium-Brussels",
-    "deadline": "09-Dec-2026, 10:59:00 PM",
-    "org": "NATO International Staff (NATO IS)",
-    "grade": "NATO Grade G17",
-    "first_seen": "2026-12-07T17:43:25.609195+00:00"
   },
   "261667": {
     "title": "Officer, Intelligence-related Capabilities",
@@ -279,6 +271,14 @@
     "grade": "NATO Grade G17",
     "first_seen": "2026-12-08T18:56:25.641945+00:00"
   },
+  "261878": {
+    "title": "Nurse",
+    "location": "Belgium-Mons",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-10T10:46:53.258855+00:00"
+  },
   "261829": {
     "title": "Network Engineer (Project Post)",
     "location": "Belgium-Brussels",
@@ -286,14 +286,6 @@
     "org": "Battlefield Information Collection and Exploitation System (BICES)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-02T10:45:38.683003+00:00"
-  },
-  "261816": {
-    "title": "Investigator",
-    "location": "Belgium-Brussels",
-    "deadline": "08-Dec-2026, 10:59:00 PM",
-    "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-25T19:33:39.365928+00:00"
   },
   "261740": {
     "title": "Internship Human Resources",
@@ -334,6 +326,22 @@
     "org": "Joint Analysis, Training and Education Centre (JATEC)",
     "grade": "NATO Grade G20",
     "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
+  "261831": {
+    "title": "Cybersecurity Lead",
+    "location": "United Kingdom-London",
+    "deadline": "07-Jan-2027, 10:59:00 PM",
+    "org": "Defence Innovation Accelerator for the North Atlantic (DIANA)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-10T10:46:53.258855+00:00"
+  },
+  "261858": {
+    "title": "Cyber Security Tool Manager",
+    "location": "Belgium-Mons",
+    "deadline": "14-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-10T10:46:53.258855+00:00"
   },
   "261458": {
     "title": "Cyber Security Engineer (Cryptography)",
