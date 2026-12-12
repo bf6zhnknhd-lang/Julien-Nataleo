@@ -2604,5 +2604,32 @@
       "budget"
     ],
     "removed_at": "2026-12-10T10:46:53.259400+00:00"
+  },
+  {
+    "job_number": "261612",
+    "title": "Staff Officer (Treasury & Accounting Operations)",
+    "location": "United States of America-Norfolk",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261612",
+    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-02T10:45:38.683003+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "accounting",
+      "treasury"
+    ],
+    "removed_at": "2026-12-12T02:42:02.619330+00:00"
+  },
+  {
+    "job_number": "261884",
+    "title": "Temporary Staff (MARCOM)",
+    "location": "United Kingdom-Northwood",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261884",
+    "org": "Headquarters Allied Maritime Command (HQ MARCOM)",
+    "grade": "TEMP",
+    "first_seen": "2026-12-07T17:43:25.609195+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-12T02:42:02.619330+00:00"
   }
 ]
