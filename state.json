@@ -1,20 +1,4 @@
 {
-  "261801": {
-    "title": "Head, Defence Advisory Section - NRU",
-    "location": "Ukraine-Kyiv, Belgium-Brussels",
-    "deadline": "13-Dec-2026, 10:59:00 PM",
-    "org": "NATO International Staff (NATO IS)",
-    "grade": "NATO Grade G22",
-    "first_seen": "2026-11-22T21:35:12.615007+00:00"
-  },
-  "261842": {
-    "title": "Contracting Officer (NMI)",
-    "location": "Italy",
-    "deadline": "14-Dec-2026, 10:59:00 PM",
-    "org": "Joint Force Command Naples (JFCNP)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-30T17:33:08.765586+00:00"
-  },
   "260215": {
     "title": "Visiting Scientist Programme",
     "location": "Italy-La Spezia",
@@ -55,6 +39,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-12T02:42:02.618331+00:00"
   },
+  "261800": {
+    "title": "TEMPORARY STAFF: Coordination Officer (Vehicle Asset Management)",
+    "location": "Belgium-Mons",
+    "deadline": "16-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-14T23:40:34.240973+00:00"
+  },
   "261428": {
     "title": "Temporary Staff (NATO HQ)",
     "location": "Belgium-Brussels",
@@ -86,14 +78,6 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
-  },
-  "261836": {
-    "title": "TEMPORARY POST - Staff Assistant (Support Travel Clerk)",
-    "location": "Belgium-Mons",
-    "deadline": "13-Dec-2026, 10:59:00 PM",
-    "org": "NATO CIS Group (NCISG)",
-    "grade": "NATO Grade G10",
-    "first_seen": "2026-12-08T18:56:25.641945+00:00"
   },
   "261787": {
     "title": "TEMPORARY POST - Civil Engineer- SOFCOM",
@@ -151,14 +135,6 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-11-17T16:12:43.251198+00:00"
   },
-  "260518": {
-    "title": "Staff Officer (Information Analyst)",
-    "location": "Netherlands-Brunssum",
-    "deadline": "13-Dec-2026, 10:59:00 PM",
-    "org": "Joint Force Command Brunssum (JFCBS)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-11T21:43:22.804459+00:00"
-  },
   "261873": {
     "title": "Staff Officer (Exercise Coordination & Alignment)",
     "location": "United States of America-Norfolk",
@@ -190,6 +166,14 @@
     "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
     "grade": "NATO Grade G8",
     "first_seen": "2026-12-07T17:43:25.609195+00:00"
+  },
+  "261892": {
+    "title": "Staff Assistant (Infra Data Manager Engineer) - NATO 2030",
+    "location": "Netherlands-Brunssum",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "Joint Force Command Brunssum (JFCBS)",
+    "grade": "NATO Grade G14",
+    "first_seen": "2026-12-14T23:40:34.240973+00:00"
   },
   "261867": {
     "title": "Staff Assistant (Business Continuity)",
@@ -287,13 +271,13 @@
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-24T08:33:58.461017+00:00"
   },
-  "261667": {
-    "title": "Officer, Intelligence-related Capabilities",
-    "location": "Belgium-Brussels",
-    "deadline": "13-Dec-2026, 10:59:00 PM",
-    "org": "NATO International Staff (NATO IS)",
-    "grade": "NATO Grade G17-G20",
-    "first_seen": "2026-11-17T16:12:43.251198+00:00"
+  "261874": {
+    "title": "PKI Engineer",
+    "location": "Belgium-Mons",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-14T23:40:34.240973+00:00"
   },
   "261869": {
     "title": "Officer, Digital Backbone CIS and Cyber Security",
@@ -326,14 +310,6 @@
     "org": "Battlefield Information Collection and Exploitation System (BICES)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-02T10:45:38.683003+00:00"
-  },
-  "261740": {
-    "title": "Internship Human Resources",
-    "location": "France-Paris",
-    "deadline": "13-Dec-2026, 10:59:00 PM",
-    "org": "Collaboration Support Office (CSO)",
-    "grade": "Unclassified",
-    "first_seen": "2026-11-16T14:06:30.731792+00:00"
   },
   "261877": {
     "title": "Information Knowledge Management (IKM) Assistant",
@@ -399,13 +375,13 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-10T10:46:53.258855+00:00"
   },
-  "261458": {
-    "title": "Cyber Security Engineer (Cryptography)",
+  "261856": {
+    "title": "Cyber Security Assessor",
     "location": "Belgium-Mons",
-    "deadline": "14-Dec-2026, 10:59:00 PM",
+    "deadline": "14-Jan-2027, 10:59:00 PM",
     "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G17",
-    "first_seen": "2026-11-23T16:37:54.459106+00:00"
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-14T23:40:34.240973+00:00"
   },
   "261880": {
     "title": "Coordinator, Risk Resilience Information Management",

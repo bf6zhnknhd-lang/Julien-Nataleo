@@ -2631,5 +2631,93 @@
     "was_match": false,
     "matched_keywords": [],
     "removed_at": "2026-12-12T02:42:02.619330+00:00"
+  },
+  {
+    "job_number": "261842",
+    "title": "Contracting Officer (NMI)",
+    "location": "Italy",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261842",
+    "org": "Joint Force Command Naples (JFCNP)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-30T17:33:08.765586+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "contracting"
+    ],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "261667",
+    "title": "Officer, Intelligence-related Capabilities",
+    "location": "Belgium-Brussels",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261667",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G17-G20",
+    "first_seen": "2026-11-17T16:12:43.251198+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "261740",
+    "title": "Internship Human Resources",
+    "location": "France-Paris",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261740",
+    "org": "Collaboration Support Office (CSO)",
+    "grade": "Unclassified",
+    "first_seen": "2026-11-16T14:06:30.731792+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "260518",
+    "title": "Staff Officer (Information Analyst)",
+    "location": "Netherlands-Brunssum",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=260518",
+    "org": "Joint Force Command Brunssum (JFCBS)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-11-11T21:43:22.804459+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "261836",
+    "title": "TEMPORARY POST - Staff Assistant (Support Travel Clerk)",
+    "location": "Belgium-Mons",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261836",
+    "org": "NATO CIS Group (NCISG)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-08T18:56:25.641945+00:00",
+    "was_match": true,
+    "matched_keywords": [
+      "travel"
+    ],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "261801",
+    "title": "Head, Defence Advisory Section - NRU",
+    "location": "Ukraine-Kyiv, Belgium-Brussels",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261801",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G22",
+    "first_seen": "2026-11-22T21:35:12.615007+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
+  },
+  {
+    "job_number": "261458",
+    "title": "Cyber Security Engineer (Cryptography)",
+    "location": "Belgium-Mons",
+    "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261458",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-11-23T16:37:54.459106+00:00",
+    "was_match": false,
+    "matched_keywords": [],
+    "removed_at": "2026-12-14T23:40:34.241992+00:00"
   }
 ]
