@@ -1,58 +1,30 @@
 {
-  "total": 54,
+  "total": 52,
   "jobs": [
     {
-      "job_number": "261856",
-      "title": "Cyber Security Assessor",
-      "location": "Belgium-Mons",
-      "deadline": "14-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-14T23:40:34.240973+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261856",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261874",
-      "title": "PKI Engineer",
-      "location": "Belgium-Mons",
-      "deadline": "17-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-14T23:40:34.240973+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261874",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261892",
-      "title": "Staff Assistant (Infra Data Manager Engineer) - NATO 2030",
-      "location": "Netherlands-Brunssum",
+      "job_number": "261443",
+      "title": "Principal Assistant (GENAD 2030)",
+      "location": "Belgium-Brussels",
       "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "Joint Force Command Brunssum (JFCBS)",
-      "grade": "NATO Grade G14",
-      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "org": "International Military Staff (NATO IMS)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-16T08:29:44.246449+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261892",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261443",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
     },
     {
-      "job_number": "261800",
-      "title": "TEMPORARY STAFF: Coordination Officer (Vehicle Asset Management)",
+      "job_number": "261793",
+      "title": "TEMPORARY STAFF: Junior Analyst (Operational Energy)",
       "location": "Belgium-Mons",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
       "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "grade": "NATO Grade G11",
+      "first_seen": "2026-12-16T08:29:44.246449+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261800",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261793",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -192,6 +164,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261856",
+      "title": "Cyber Security Assessor",
+      "location": "Belgium-Mons",
+      "deadline": "14-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261856",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261858",
       "title": "Cyber Security Tool Manager",
       "location": "Belgium-Mons",
@@ -243,20 +229,6 @@
       "first_seen": "2026-12-12T02:42:02.618331+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261886",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261583",
-      "title": "Head, Service Operations Branch",
-      "location": "Norway-Bodo",
-      "deadline": "15-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-12-02T10:45:38.683003+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261583",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -346,6 +318,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261874",
+      "title": "PKI Engineer",
+      "location": "Belgium-Mons",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261874",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261822",
       "title": "Political Advisor",
       "location": "Türkiye-Izmir",
@@ -430,20 +416,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261817",
-      "title": "Senior Technician (Digital Communications Services)",
-      "location": "United States of America-Norfolk",
-      "deadline": "15-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-12-01T08:57:03.733167+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261817",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261848",
       "title": "Senior Technician (multiple positions)",
       "location": "Italy-La Spezia",
@@ -495,6 +467,20 @@
       "first_seen": "2026-12-02T10:45:38.683003+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261867",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261892",
+      "title": "Staff Assistant (Infra Data Manager Engineer) - NATO 2030",
+      "location": "Netherlands-Brunssum",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Brunssum (JFCBS)",
+      "grade": "NATO Grade G14",
+      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261892",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -584,20 +570,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261786",
-      "title": "Staff Officer (Readiness and Crisis Response)",
-      "location": "Belgium-Mons",
-      "deadline": "15-Dec-2026, 10:59:00 PM",
-      "org": "NATO CIS Group (NCISG)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-11-25T19:33:39.365928+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261786",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261819",
       "title": "TEMPORARY Consultant - Assistant CDAO",
       "location": "Belgium-Mons",
@@ -640,6 +612,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261800",
+      "title": "TEMPORARY STAFF: Coordination Officer (Vehicle Asset Management)",
+      "location": "Belgium-Mons",
+      "deadline": "16-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-14T23:40:34.240973+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261800",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261788",
       "title": "TEMPORARY STAFF: HNS Minimum Operational Requirements Manager (Logistic Capability Development Section)",
       "location": "Belgium-Mons",
@@ -677,20 +663,6 @@
       "first_seen": "2026-12-10T10:46:53.258855+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261806",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261813",
-      "title": "Technician (Climate Control – Air Conditioning)",
-      "location": "Netherlands-Brunssum",
-      "deadline": "15-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-11-22T21:35:12.615007+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261813",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -766,5 +738,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-14T23:40:50.057820+00:00"
+  "generated_at": "2026-12-16T08:29:59.101481+00:00"
 }

@@ -23,6 +23,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-10T10:46:53.258855+00:00"
   },
+  "261793": {
+    "title": "TEMPORARY STAFF: Junior Analyst (Operational Energy)",
+    "location": "Belgium-Mons",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G11",
+    "first_seen": "2026-12-16T08:29:44.246449+00:00"
+  },
   "261805": {
     "title": "TEMPORARY STAFF: HNS Technical Arrangements Assistant JOA C",
     "location": "Belgium-Mons",
@@ -102,22 +110,6 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
-  },
-  "261813": {
-    "title": "Technician (Climate Control – Air Conditioning)",
-    "location": "Netherlands-Brunssum",
-    "deadline": "15-Dec-2026, 10:59:00 PM",
-    "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G10",
-    "first_seen": "2026-11-22T21:35:12.615007+00:00"
-  },
-  "261786": {
-    "title": "Staff Officer (Readiness and Crisis Response)",
-    "location": "Belgium-Mons",
-    "deadline": "15-Dec-2026, 10:59:00 PM",
-    "org": "NATO CIS Group (NCISG)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-25T19:33:39.365928+00:00"
   },
   "261904": {
     "title": "Staff Officer (Operations Assessment Analyst)",
@@ -207,14 +199,6 @@
     "grade": "NATO Grade G12-G14",
     "first_seen": "2026-11-26T16:47:41.410296+00:00"
   },
-  "261817": {
-    "title": "Senior Technician (Digital Communications Services)",
-    "location": "United States of America-Norfolk",
-    "deadline": "15-Dec-2026, 10:59:00 PM",
-    "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G10",
-    "first_seen": "2026-12-01T08:57:03.733167+00:00"
-  },
   "261815": {
     "title": "Senior Cyber Security Engineer (Linux)",
     "location": "Belgium-Mons",
@@ -254,6 +238,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G12",
     "first_seen": "2026-12-04T18:54:45.350389+00:00"
+  },
+  "261443": {
+    "title": "Principal Assistant (GENAD 2030)",
+    "location": "Belgium-Brussels",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "International Military Staff (NATO IMS)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-16T08:29:44.246449+00:00"
   },
   "261888": {
     "title": "Principal Accountant",
@@ -326,14 +318,6 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G17",
     "first_seen": "2026-12-12T02:42:02.618331+00:00"
-  },
-  "261583": {
-    "title": "Head, Service Operations Branch",
-    "location": "Norway-Bodo",
-    "deadline": "15-Dec-2026, 10:59:00 PM",
-    "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G17",
-    "first_seen": "2026-12-02T10:45:38.683003+00:00"
   },
   "261886": {
     "title": "Head, Business Management Systems",
