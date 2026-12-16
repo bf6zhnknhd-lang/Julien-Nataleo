@@ -1,4 +1,12 @@
 {
+  "261906": {
+    "title": "NATO Senior Representative, Ukraine",
+    "location": "Ukraine-Kyiv, Belgium-Brussels",
+    "deadline": "31-Jan-2027, 10:59:00 PM",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "Unclassified",
+    "first_seen": "2026-12-16T16:44:45.512547+00:00"
+  },
   "260215": {
     "title": "Visiting Scientist Programme",
     "location": "Italy-La Spezia",
@@ -14,6 +22,14 @@
     "org": "Centre for Maritime Research and Experimentation (CMRE)",
     "grade": "NATO Grade G2",
     "first_seen": "2026-10-06T11:06:45.981458+00:00"
+  },
+  "261921": {
+    "title": "TEMPORARY STAFF: User Experience UI/UX Integrator",
+    "location": "Belgium-Mons",
+    "deadline": "18-Dec-2026, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G11",
+    "first_seen": "2026-12-16T16:44:45.512547+00:00"
   },
   "261806": {
     "title": "TEMPORARY STAFF: Staff Officer (Nex Gen M&S Integration)",
@@ -238,6 +254,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G12",
     "first_seen": "2026-12-04T18:54:45.350389+00:00"
+  },
+  "261910": {
+    "title": "Principal Assistant, Program Support",
+    "location": "Belgium-Mons",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-16T16:44:45.512547+00:00"
   },
   "261443": {
     "title": "Principal Assistant (GENAD 2030)",
