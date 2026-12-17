@@ -311,6 +311,14 @@
     "grade": "NATO Grade G16-G18",
     "first_seen": "2026-12-17T12:28:15.394967+00:00"
   },
+  "261843": {
+    "title": "IT Engineer (multiple positions)",
+    "location": "Italy-La Spezia",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "Centre for Maritime Research and Experimentation (CMRE)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-17T18:00:15.165406+00:00"
+  },
   "261877": {
     "title": "Information Knowledge Management (IKM) Assistant",
     "location": "Italy-La Spezia",
@@ -399,6 +407,14 @@
     "grade": "NATO Grade G23",
     "first_seen": "2026-11-25T19:33:39.365928+00:00"
   },
+  "261901": {
+    "title": "Budget Officer (2 posts)",
+    "location": "Belgium-Brussels",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G11-G15",
+    "first_seen": "2026-12-17T18:00:15.165406+00:00"
+  },
   "261857": {
     "title": "Branch Head (Budget)",
     "location": "Netherlands-Brunssum",
@@ -414,5 +430,13 @@
     "org": "NATO International Staff (NATO IS)",
     "grade": "NATO Grade G8-G10",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
+  },
+  "261934": {
+    "title": "Administrative Assistant",
+    "location": "United Kingdom-London, EE-Tallinn, CA-Halifax",
+    "deadline": "18-Jan-2027, 10:59:00 PM",
+    "org": "Defence Innovation Accelerator for the North Atlantic (DIANA)",
+    "grade": "NATO Grade G8-G10",
+    "first_seen": "2026-12-17T18:00:15.165406+00:00"
   }
 }

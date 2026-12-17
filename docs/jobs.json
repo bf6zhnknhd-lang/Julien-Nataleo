@@ -1,32 +1,46 @@
 {
-  "total": 52,
+  "total": 55,
   "jobs": [
     {
-      "job_number": "261882",
-      "title": "Staff Assistant (Facility Management, Finance and Property Disposal)",
-      "location": "Netherlands-Brunssum",
-      "deadline": "17-Jan-2027, 10:59:00 PM",
-      "org": "Joint Force Command Brunssum (JFCBS)",
-      "grade": "NATO Grade G12",
-      "first_seen": "2026-12-17T12:28:15.394967+00:00",
-      "salary": "6,117.50Euro (EUR) Monthly",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261882",
-      "is_new": true,
-      "match_score": 2,
-      "matched_keywords": [
-        "finance"
-      ]
-    },
-    {
-      "job_number": "261890",
-      "title": "Language Professional: Terminologist/Technologist",
+      "job_number": "261901",
+      "title": "Budget Officer (2 posts)",
       "location": "Belgium-Brussels",
       "deadline": "10-Jan-2027, 10:59:00 PM",
       "org": "NATO International Staff (NATO IS)",
-      "grade": "NATO Grade G16-G18",
-      "first_seen": "2026-12-17T12:28:15.394967+00:00",
+      "grade": "NATO Grade G11-G15",
+      "first_seen": "2026-12-17T18:00:15.165406+00:00",
+      "salary": "5,407.37Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261901",
+      "is_new": true,
+      "match_score": 3,
+      "matched_keywords": [
+        "budget"
+      ]
+    },
+    {
+      "job_number": "261934",
+      "title": "Administrative Assistant",
+      "location": "United Kingdom-London, EE-Tallinn, CA-Halifax",
+      "deadline": "18-Jan-2027, 10:59:00 PM",
+      "org": "Defence Innovation Accelerator for the North Atlantic (DIANA)",
+      "grade": "NATO Grade G8-G10",
+      "first_seen": "2026-12-17T18:00:15.165406+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261890",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261934",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261843",
+      "title": "IT Engineer (multiple positions)",
+      "location": "Italy-La Spezia",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Centre for Maritime Research and Experimentation (CMRE)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-17T18:00:15.165406+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261843",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -77,6 +91,22 @@
       "match_score": 2,
       "matched_keywords": [
         "accountant"
+      ]
+    },
+    {
+      "job_number": "261882",
+      "title": "Staff Assistant (Facility Management, Finance and Property Disposal)",
+      "location": "Netherlands-Brunssum",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Brunssum (JFCBS)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-17T12:28:15.394967+00:00",
+      "salary": "6,117.50Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261882",
+      "is_new": false,
+      "match_score": 2,
+      "matched_keywords": [
+        "finance"
       ]
     },
     {
@@ -245,6 +275,20 @@
       "first_seen": "2026-12-04T10:02:21.484348+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261877",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261890",
+      "title": "Language Professional: Terminologist/Technologist",
+      "location": "Belgium-Brussels",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G16-G18",
+      "first_seen": "2026-12-17T12:28:15.394967+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261890",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -740,5 +784,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-17T12:28:34.691545+00:00"
+  "generated_at": "2026-12-17T18:00:36.921359+00:00"
 }
