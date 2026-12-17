@@ -1,44 +1,32 @@
 {
-  "total": 55,
+  "total": 52,
   "jobs": [
     {
-      "job_number": "261906",
-      "title": "NATO Senior Representative, Ukraine",
-      "location": "Ukraine-Kyiv, Belgium-Brussels",
-      "deadline": "31-Jan-2027, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "Unclassified",
-      "first_seen": "2026-12-16T16:44:45.512547+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261906",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261910",
-      "title": "Principal Assistant, Program Support",
-      "location": "Belgium-Mons",
-      "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "job_number": "261882",
+      "title": "Staff Assistant (Facility Management, Finance and Property Disposal)",
+      "location": "Netherlands-Brunssum",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Brunssum (JFCBS)",
       "grade": "NATO Grade G12",
-      "first_seen": "2026-12-16T16:44:45.512547+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261910",
+      "first_seen": "2026-12-17T12:28:15.394967+00:00",
+      "salary": "6,117.50Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261882",
       "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
+      "match_score": 2,
+      "matched_keywords": [
+        "finance"
+      ]
     },
     {
-      "job_number": "261921",
-      "title": "TEMPORARY STAFF: User Experience UI/UX Integrator",
-      "location": "Belgium-Mons",
-      "deadline": "18-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G11",
-      "first_seen": "2026-12-16T16:44:45.512547+00:00",
+      "job_number": "261890",
+      "title": "Language Professional: Terminologist/Technologist",
+      "location": "Belgium-Brussels",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G16-G18",
+      "first_seen": "2026-12-17T12:28:15.394967+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261921",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261890",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -106,20 +94,6 @@
       "matched_keywords": [
         "contracting"
       ]
-    },
-    {
-      "job_number": "261804",
-      "title": "Analyst (CIMIC Knowledge Development)",
-      "location": "Germany-Ulm",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Allied Joint Support and Enabling Command (HQ JSEC)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-11-17T16:15:29.459793+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261804",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
     },
     {
       "job_number": "261810",
@@ -276,6 +250,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261906",
+      "title": "NATO Senior Representative, Ukraine",
+      "location": "Ukraine-Kyiv, Belgium-Brussels",
+      "deadline": "31-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "Unclassified",
+      "first_seen": "2026-12-16T16:44:45.512547+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261906",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261829",
       "title": "Network Engineer (Project Post)",
       "location": "Belgium-Brussels",
@@ -369,6 +357,20 @@
       "first_seen": "2026-12-16T08:29:44.246449+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261443",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261910",
+      "title": "Principal Assistant, Program Support",
+      "location": "Belgium-Mons",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-16T16:44:45.512547+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261910",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -570,20 +572,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261803",
-      "title": "Staff Officer (Information Assurance)",
-      "location": "Germany-Ulm",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Allied Joint Support and Enabling Command (HQ JSEC)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-11-17T16:12:43.251198+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261803",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261904",
       "title": "Staff Officer (Operations Assessment Analyst)",
       "location": "Germany-Ulm",
@@ -640,48 +628,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261800",
-      "title": "TEMPORARY STAFF: Coordination Officer (Vehicle Asset Management)",
-      "location": "Belgium-Mons",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-12-14T23:40:34.240973+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261800",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261788",
-      "title": "TEMPORARY STAFF: HNS Minimum Operational Requirements Manager (Logistic Capability Development Section)",
-      "location": "Belgium-Mons",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-12T02:42:02.618331+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261788",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261805",
-      "title": "TEMPORARY STAFF: HNS Technical Arrangements Assistant JOA C",
-      "location": "Belgium-Mons",
-      "deadline": "16-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-12-12T02:42:02.618331+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261805",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261793",
       "title": "TEMPORARY STAFF: Junior Analyst (Operational Energy)",
       "location": "Belgium-Mons",
@@ -705,6 +651,20 @@
       "first_seen": "2026-12-10T10:46:53.258855+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261806",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261921",
+      "title": "TEMPORARY STAFF: User Experience UI/UX Integrator",
+      "location": "Belgium-Mons",
+      "deadline": "18-Dec-2026, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G11",
+      "first_seen": "2026-12-16T16:44:45.512547+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261921",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -780,5 +740,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-16T16:44:59.173365+00:00"
+  "generated_at": "2026-12-17T12:28:34.691545+00:00"
 }
