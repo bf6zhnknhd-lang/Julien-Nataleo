@@ -1,74 +1,16 @@
 {
-  "total": 59,
+  "total": 60,
   "jobs": [
     {
-      "job_number": "261935",
-      "title": "Treasury and Accounts Receivable Clerk",
-      "location": "Italy-Naples",
-      "deadline": "08-Jan-2027, 10:59:00 PM",
-      "org": "Joint Force Command Naples (JFCNP)",
-      "grade": "LWR",
-      "first_seen": "2026-12-18T12:02:19.590285+00:00",
-      "salary": "2,531.00Euro (EUR) Monthly",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261935",
-      "is_new": true,
-      "match_score": 1,
-      "matched_keywords": [
-        "treasury"
-      ]
-    },
-    {
-      "job_number": "261903",
-      "title": "Assistant (Multiple posts) + Reserve Lists",
-      "location": "Belgium-Brussels",
-      "deadline": "20-Jan-2027, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "Apply|Add to My Job Cart",
-      "first_seen": "2026-12-18T12:02:19.590285+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261903",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261899",
-      "title": "Chief Service Operations",
-      "location": "Belgium-Mons",
-      "deadline": "24-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G23",
-      "first_seen": "2026-12-18T12:02:19.590285+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261899",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261908",
-      "title": "Staff Assistant (2030 OPFOR Requirements Developer)",
+      "job_number": "261938",
+      "title": "Staff Assistant (Community Services)",
       "location": "Norway-Stavanger",
       "deadline": "17-Jan-2027, 10:59:00 PM",
       "org": "Joint Warfare Centre (JWC)",
-      "grade": "NATO Grade G12",
-      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-18T17:38:36.792037+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261908",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261907",
-      "title": "Staff Assistant (2030 OPFOR Space Operations Expert)",
-      "location": "Norway-Stavanger",
-      "deadline": "17-Jan-2027, 10:59:00 PM",
-      "org": "Joint Warfare Centre (JWC)",
-      "grade": "NATO Grade G12",
-      "first_seen": "2026-12-18T12:02:19.590285+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261907",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261938",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -170,6 +112,22 @@
       ]
     },
     {
+      "job_number": "261935",
+      "title": "Treasury and Accounts Receivable Clerk",
+      "location": "Italy-Naples",
+      "deadline": "08-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Naples (JFCNP)",
+      "grade": "LWR",
+      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "salary": "2,531.00Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261935",
+      "is_new": false,
+      "match_score": 1,
+      "matched_keywords": [
+        "treasury"
+      ]
+    },
+    {
       "job_number": "261934",
       "title": "Administrative Assistant",
       "location": "United Kingdom-London, EE-Tallinn, CA-Halifax",
@@ -179,6 +137,20 @@
       "first_seen": "2026-12-17T18:00:15.165406+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261934",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261903",
+      "title": "Assistant (Multiple posts) + Reserve Lists",
+      "location": "Belgium-Brussels",
+      "deadline": "20-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "Apply|Add to My Job Cart",
+      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261903",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -207,6 +179,20 @@
       "first_seen": "2026-11-25T19:33:39.365928+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261845",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261899",
+      "title": "Chief Service Operations",
+      "location": "Belgium-Mons",
+      "deadline": "24-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G23",
+      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261899",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -590,6 +576,34 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261908",
+      "title": "Staff Assistant (2030 OPFOR Requirements Developer)",
+      "location": "Norway-Stavanger",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Joint Warfare Centre (JWC)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261908",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261907",
+      "title": "Staff Assistant (2030 OPFOR Space Operations Expert)",
+      "location": "Norway-Stavanger",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Joint Warfare Centre (JWC)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-18T12:02:19.590285+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261907",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261905",
       "title": "Staff Assistant (Administration) – Executive Support",
       "location": "United States of America-Norfolk",
@@ -842,5 +856,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-18T12:02:44.819928+00:00"
+  "generated_at": "2026-12-18T17:39:03.068660+00:00"
 }
