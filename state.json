@@ -23,6 +23,14 @@
     "grade": "NATO Grade G2",
     "first_seen": "2026-10-06T11:06:45.981458+00:00"
   },
+  "261935": {
+    "title": "Treasury and Accounts Receivable Clerk",
+    "location": "Italy-Naples",
+    "deadline": "08-Jan-2027, 10:59:00 PM",
+    "org": "Joint Force Command Naples (JFCNP)",
+    "grade": "LWR",
+    "first_seen": "2026-12-18T12:02:19.590285+00:00"
+  },
   "261921": {
     "title": "TEMPORARY STAFF: User Experience UI/UX Integrator",
     "location": "Belgium-Mons",
@@ -119,14 +127,6 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-02T20:40:03.419205+00:00"
   },
-  "261727": {
-    "title": "Staff Officer (Database Management)",
-    "location": "Italy-Poggio Renatico",
-    "deadline": "17-Dec-2026, 10:59:00 PM",
-    "org": "Joint Force Command Naples (JFCNP)",
-    "grade": "NATO Grade G15",
-    "first_seen": "2026-11-17T16:12:43.251198+00:00"
-  },
   "261891": {
     "title": "Staff Officer (2030 Digitalisation - Cloud Artificial Intelligence Architect)",
     "location": "Norway-Stavanger",
@@ -174,6 +174,22 @@
     "org": "Joint Force Command Norfolk (JFCNF)",
     "grade": "NATO Grade G8",
     "first_seen": "2026-12-12T02:42:02.618331+00:00"
+  },
+  "261907": {
+    "title": "Staff Assistant (2030 OPFOR Space Operations Expert)",
+    "location": "Norway-Stavanger",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "Joint Warfare Centre (JWC)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-18T12:02:19.590285+00:00"
+  },
+  "261908": {
+    "title": "Staff Assistant (2030 OPFOR Requirements Developer)",
+    "location": "Norway-Stavanger",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "Joint Warfare Centre (JWC)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-18T12:02:19.590285+00:00"
   },
   "261847": {
     "title": "Splunk Administrator",
@@ -399,6 +415,14 @@
     "grade": "LWR",
     "first_seen": "2026-11-27T16:32:59.762437+00:00"
   },
+  "261899": {
+    "title": "Chief Service Operations",
+    "location": "Belgium-Mons",
+    "deadline": "24-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G23",
+    "first_seen": "2026-12-18T12:02:19.590285+00:00"
+  },
   "261845": {
     "title": "Chief Data Officer",
     "location": "Belgium-Brussels",
@@ -430,6 +454,14 @@
     "org": "NATO International Staff (NATO IS)",
     "grade": "NATO Grade G8-G10",
     "first_seen": "2026-11-22T21:35:12.615007+00:00"
+  },
+  "261903": {
+    "title": "Assistant (Multiple posts) + Reserve Lists",
+    "location": "Belgium-Brussels",
+    "deadline": "20-Jan-2027, 10:59:00 PM",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "Apply|Add to My Job Cart",
+    "first_seen": "2026-12-18T12:02:19.590285+00:00"
   },
   "261934": {
     "title": "Administrative Assistant",
