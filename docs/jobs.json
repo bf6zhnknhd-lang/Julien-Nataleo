@@ -1,20 +1,6 @@
 {
-  "total": 60,
+  "total": 57,
   "jobs": [
-    {
-      "job_number": "261938",
-      "title": "Staff Assistant (Community Services)",
-      "location": "Norway-Stavanger",
-      "deadline": "17-Jan-2027, 10:59:00 PM",
-      "org": "Joint Warfare Centre (JWC)",
-      "grade": "NATO Grade G10",
-      "first_seen": "2026-12-18T17:38:36.792037+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261938",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
     {
       "job_number": "261857",
       "title": "Branch Head (Budget)",
@@ -632,6 +618,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261938",
+      "title": "Staff Assistant (Community Services)",
+      "location": "Norway-Stavanger",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "Joint Warfare Centre (JWC)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-18T17:38:36.792037+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261938",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261892",
       "title": "Staff Assistant (Infra Data Manager Engineer) - NATO 2030",
       "location": "Netherlands-Brunssum",
@@ -702,34 +702,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261819",
-      "title": "TEMPORARY Consultant - Assistant CDAO",
-      "location": "Belgium-Mons",
-      "deadline": "18-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G22",
-      "first_seen": "2026-11-22T21:35:12.615007+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261819",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261818",
-      "title": "TEMPORARY Consultant - Lead Data Steward",
-      "location": "Belgium-Mons",
-      "deadline": "18-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G20",
-      "first_seen": "2026-11-22T21:35:12.615007+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261818",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261787",
       "title": "TEMPORARY POST - Civil Engineer- SOFCOM",
       "location": "Belgium-Mons",
@@ -767,20 +739,6 @@
       "first_seen": "2026-12-10T10:46:53.258855+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261806",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261921",
-      "title": "TEMPORARY STAFF: User Experience UI/UX Integrator",
-      "location": "Belgium-Mons",
-      "deadline": "18-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G11",
-      "first_seen": "2026-12-16T16:44:45.512547+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261921",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -856,5 +814,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-18T17:39:03.068660+00:00"
+  "generated_at": "2026-12-19T11:33:00.128971+00:00"
 }
