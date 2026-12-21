@@ -191,14 +191,6 @@
     "grade": "NATO Grade G12-G14",
     "first_seen": "2026-11-26T16:47:41.410296+00:00"
   },
-  "261815": {
-    "title": "Senior Cyber Security Engineer (Linux)",
-    "location": "Belgium-Mons",
-    "deadline": "20-Dec-2026, 10:59:00 PM",
-    "org": "NATO Communications and Information Agency (NCIA)",
-    "grade": "NATO Grade G17",
-    "first_seen": "2026-11-27T16:32:59.762437+00:00"
-  },
   "261688": {
     "title": "Senior Coordination Officer",
     "location": "Belgium-Mons",
@@ -230,6 +222,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G12",
     "first_seen": "2026-12-04T18:54:45.350389+00:00"
+  },
+  "261741": {
+    "title": "Principal Solution Engineer (Space)",
+    "location": "Netherlands-The Hague",
+    "deadline": "15-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G20",
+    "first_seen": "2026-12-21T13:39:57.695908+00:00"
   },
   "261910": {
     "title": "Principal Assistant, Program Support",
@@ -319,6 +319,14 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-17T18:00:15.165406+00:00"
   },
+  "261735": {
+    "title": "Intelligence Editor",
+    "location": "Belgium-Brussels",
+    "deadline": "31-Jan-2027, 10:59:00 PM",
+    "org": "International Military Staff (NATO IMS)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-21T13:39:57.695908+00:00"
+  },
   "261877": {
     "title": "Information Knowledge Management (IKM) Assistant",
     "location": "Italy-La Spezia",
@@ -350,6 +358,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G22",
     "first_seen": "2026-11-25T19:33:39.365928+00:00"
+  },
+  "261542": {
+    "title": "Engineer (ICT Systems)",
+    "location": "Denmark-Haderslev",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-21T13:39:57.695908+00:00"
   },
   "261868": {
     "title": "Division Head (Resources & Management)",
@@ -414,6 +430,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G23",
     "first_seen": "2026-11-25T19:33:39.365928+00:00"
+  },
+  "261917": {
+    "title": "Building Technician - First Line Intervention Team (FLIT)",
+    "location": "Belgium-Brussels",
+    "deadline": "31-Jan-2027, 10:59:00 PM",
+    "org": "NATO International Staff (NATO IS)",
+    "grade": "NATO Grade G6",
+    "first_seen": "2026-12-21T13:39:57.695908+00:00"
   },
   "261901": {
     "title": "Budget Officer (2 posts)",

@@ -1,6 +1,62 @@
 {
-  "total": 57,
+  "total": 60,
   "jobs": [
+    {
+      "job_number": "261917",
+      "title": "Building Technician - First Line Intervention Team (FLIT)",
+      "location": "Belgium-Brussels",
+      "deadline": "31-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G6",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261917",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261542",
+      "title": "Engineer (ICT Systems)",
+      "location": "Denmark-Haderslev",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261542",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261735",
+      "title": "Intelligence Editor",
+      "location": "Belgium-Brussels",
+      "deadline": "31-Jan-2027, 10:59:00 PM",
+      "org": "International Military Staff (NATO IMS)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261735",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261741",
+      "title": "Principal Solution Engineer (Space)",
+      "location": "Netherlands-The Hague",
+      "deadline": "15-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G20",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261741",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
     {
       "job_number": "261857",
       "title": "Branch Head (Budget)",
@@ -520,20 +576,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261815",
-      "title": "Senior Cyber Security Engineer (Linux)",
-      "location": "Belgium-Mons",
-      "deadline": "20-Dec-2026, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G17",
-      "first_seen": "2026-11-27T16:32:59.762437+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261815",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261848",
       "title": "Senior Technician (multiple positions)",
       "location": "Italy-La Spezia",
@@ -814,5 +856,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-20T16:21:07.803934+00:00"
+  "generated_at": "2026-12-21T13:40:24.097932+00:00"
 }
