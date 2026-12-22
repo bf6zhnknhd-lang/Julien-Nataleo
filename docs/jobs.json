@@ -1,58 +1,78 @@
 {
-  "total": 60,
+  "total": 65,
   "jobs": [
     {
-      "job_number": "261917",
-      "title": "Building Technician - First Line Intervention Team (FLIT)",
-      "location": "Belgium-Brussels",
-      "deadline": "31-Jan-2027, 10:59:00 PM",
-      "org": "NATO International Staff (NATO IS)",
-      "grade": "NATO Grade G6",
-      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "job_number": "261942",
+      "title": "Staff Assistant (Budget and Payroll)",
+      "location": "United States of America-Norfolk",
+      "deadline": "20-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Norfolk (JFCNF)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-22T13:33:36.193005+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261917",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261942",
+      "is_new": true,
+      "match_score": 4,
+      "matched_keywords": [
+        "budget",
+        "payroll"
+      ]
+    },
+    {
+      "job_number": "261943",
+      "title": "Staff Officer (Budget and Payroll Management)",
+      "location": "United States of America-Norfolk",
+      "deadline": "20-Jan-2027, 10:59:00 PM",
+      "org": "Joint Force Command Norfolk (JFCNF)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-22T13:33:36.193005+00:00",
+      "salary": "9,005.87US Dollar (USD) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261943",
+      "is_new": true,
+      "match_score": 4,
+      "matched_keywords": [
+        "budget",
+        "payroll"
+      ]
+    },
+    {
+      "job_number": "261939",
+      "title": "Cyber Security Defender - Network Security Tool Manager",
+      "location": "Belgium-Mons",
+      "deadline": "17-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-22T13:33:36.193005+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261939",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
     },
     {
-      "job_number": "261542",
-      "title": "Engineer (ICT Systems)",
-      "location": "Denmark-Haderslev",
+      "job_number": "261805",
+      "title": "TEMPORARY STAFF: HNS Technical Arrangements Assistant JOA C",
+      "location": "Belgium-Mons",
       "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-22T13:33:36.193005+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261542",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261805",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
     },
     {
-      "job_number": "261735",
-      "title": "Intelligence Editor",
-      "location": "Belgium-Brussels",
-      "deadline": "31-Jan-2027, 10:59:00 PM",
-      "org": "International Military Staff (NATO IMS)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-21T13:39:57.695908+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261735",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261741",
-      "title": "Principal Solution Engineer (Space)",
-      "location": "Netherlands-The Hague",
-      "deadline": "15-Jan-2027, 10:59:00 PM",
+      "job_number": "261813",
+      "title": "Technician (Climate Control – Air Conditioning)",
+      "location": "Netherlands-Brunssum",
+      "deadline": "04-Jan-2027, 10:59:00 PM",
       "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G20",
-      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-22T13:33:36.193005+00:00",
       "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261741",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261813",
       "is_new": true,
       "match_score": 0,
       "matched_keywords": []
@@ -212,6 +232,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261917",
+      "title": "Building Technician - First Line Intervention Team (FLIT)",
+      "location": "Belgium-Brussels",
+      "deadline": "31-Jan-2027, 10:59:00 PM",
+      "org": "NATO International Staff (NATO IS)",
+      "grade": "NATO Grade G6",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261917",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261845",
       "title": "Chief Data Officer",
       "location": "Belgium-Brussels",
@@ -324,6 +358,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261542",
+      "title": "Engineer (ICT Systems)",
+      "location": "Denmark-Haderslev",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261542",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261886",
       "title": "Head, Business Management Systems",
       "location": "Belgium-Brussels",
@@ -375,6 +423,20 @@
       "first_seen": "2026-12-04T10:02:21.484348+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261877",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261735",
+      "title": "Intelligence Editor",
+      "location": "Belgium-Brussels",
+      "deadline": "31-Jan-2027, 10:59:00 PM",
+      "org": "International Military Staff (NATO IMS)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261735",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -515,6 +577,20 @@
       "first_seen": "2026-12-16T16:44:45.512547+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261910",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261741",
+      "title": "Principal Solution Engineer (Space)",
+      "location": "Netherlands-The Hague",
+      "deadline": "15-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G20",
+      "first_seen": "2026-12-21T13:39:57.695908+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261741",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -856,5 +932,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-21T13:40:24.097932+00:00"
+  "generated_at": "2026-12-22T13:34:09.676515+00:00"
 }

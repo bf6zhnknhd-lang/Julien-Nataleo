@@ -47,6 +47,14 @@
     "grade": "NATO Grade G11",
     "first_seen": "2026-12-16T08:29:44.246449+00:00"
   },
+  "261805": {
+    "title": "TEMPORARY STAFF: HNS Technical Arrangements Assistant JOA C",
+    "location": "Belgium-Mons",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-22T13:33:36.193005+00:00"
+  },
   "261428": {
     "title": "Temporary Staff (NATO HQ)",
     "location": "Belgium-Brussels",
@@ -87,6 +95,14 @@
     "grade": "NATO Grade G17",
     "first_seen": "2026-11-16T14:06:30.731792+00:00"
   },
+  "261813": {
+    "title": "Technician (Climate Control – Air Conditioning)",
+    "location": "Netherlands-Brunssum",
+    "deadline": "04-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-22T13:33:36.193005+00:00"
+  },
   "261904": {
     "title": "Staff Officer (Operations Assessment Analyst)",
     "location": "Germany-Ulm",
@@ -102,6 +118,14 @@
     "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-02T20:40:03.419205+00:00"
+  },
+  "261943": {
+    "title": "Staff Officer (Budget and Payroll Management)",
+    "location": "United States of America-Norfolk",
+    "deadline": "20-Jan-2027, 10:59:00 PM",
+    "org": "Joint Force Command Norfolk (JFCNF)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-22T13:33:36.193005+00:00"
   },
   "261891": {
     "title": "Staff Officer (2030 Digitalisation - Cloud Artificial Intelligence Architect)",
@@ -150,6 +174,14 @@
     "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
     "grade": "NATO Grade G10",
     "first_seen": "2026-12-02T10:45:38.683003+00:00"
+  },
+  "261942": {
+    "title": "Staff Assistant (Budget and Payroll)",
+    "location": "United States of America-Norfolk",
+    "deadline": "20-Jan-2027, 10:59:00 PM",
+    "org": "Joint Force Command Norfolk (JFCNF)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-22T13:33:36.193005+00:00"
   },
   "261905": {
     "title": "Staff Assistant (Administration) – Executive Support",
@@ -390,6 +422,14 @@
     "org": "NATO Communications and Information Agency (NCIA)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-10T10:46:53.258855+00:00"
+  },
+  "261939": {
+    "title": "Cyber Security Defender - Network Security Tool Manager",
+    "location": "Belgium-Mons",
+    "deadline": "17-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G15",
+    "first_seen": "2026-12-22T13:33:36.193005+00:00"
   },
   "261856": {
     "title": "Cyber Security Assessor",
