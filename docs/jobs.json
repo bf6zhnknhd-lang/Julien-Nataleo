@@ -1,33 +1,23 @@
 {
-  "total": 65,
+  "total": 66,
   "jobs": [
     {
-      "job_number": "261949",
-      "title": "Contract Specialists Talent Pipeline | Multiple Roles and Locations",
-      "location": "Belgium-Brussels, Netherlands-The Hague, United States of America-Norfolk More...",
-      "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G17-G20",
-      "first_seen": "2026-12-23T13:10:28.798132+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261949",
+      "job_number": "261950",
+      "title": "TEMP POSITION - Financial Assistant (Centralised Finance and Accounting)",
+      "location": "Belgium-Mons",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-23T19:35:37.477903+00:00",
+      "salary": "4,895.22Euro (EUR) Monthly",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261950",
       "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "261946",
-      "title": "Senior HR Business Partner Talent Pipeline | Multiple Roles and Locations",
-      "location": "Belgium-Brussels, Netherlands-The Hague, Belgium-Mons",
-      "deadline": "10-Jan-2027, 10:59:00 PM",
-      "org": "NATO Communications and Information Agency (NCIA)",
-      "grade": "NATO Grade G17-G20",
-      "first_seen": "2026-12-23T13:10:28.798132+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261946",
-      "is_new": true,
-      "match_score": 0,
-      "matched_keywords": []
+      "match_score": 6,
+      "matched_keywords": [
+        "financial",
+        "finance",
+        "accounting"
+      ]
     },
     {
       "job_number": "261942",
@@ -269,6 +259,20 @@
       "first_seen": "2026-11-27T16:32:59.762437+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261773",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261949",
+      "title": "Contract Specialists Talent Pipeline | Multiple Roles and Locations",
+      "location": "Belgium-Brussels, Netherlands-The Hague, United States of America-Norfolk More...",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G17-G20",
+      "first_seen": "2026-12-23T13:10:28.798132+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261949",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -638,6 +642,20 @@
       "matched_keywords": []
     },
     {
+      "job_number": "261946",
+      "title": "Senior HR Business Partner Talent Pipeline | Multiple Roles and Locations",
+      "location": "Belgium-Brussels, Netherlands-The Hague, Belgium-Mons",
+      "deadline": "10-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G17-G20",
+      "first_seen": "2026-12-23T13:10:28.798132+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261946",
+      "is_new": false,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
       "job_number": "261848",
       "title": "Senior Technician (multiple positions)",
       "location": "Italy-La Spezia",
@@ -932,5 +950,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-23T13:10:59.294587+00:00"
+  "generated_at": "2026-12-23T19:36:14.441762+00:00"
 }
