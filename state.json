@@ -167,14 +167,6 @@
     "grade": "NATO Grade G10",
     "first_seen": "2026-12-18T17:38:36.792037+00:00"
   },
-  "261867": {
-    "title": "Staff Assistant (Business Continuity)",
-    "location": "United States of America-Norfolk",
-    "deadline": "22-Dec-2026, 10:59:00 PM",
-    "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-    "grade": "NATO Grade G10",
-    "first_seen": "2026-12-02T10:45:38.683003+00:00"
-  },
   "261942": {
     "title": "Staff Assistant (Budget and Payroll)",
     "location": "United States of America-Norfolk",
@@ -222,6 +214,14 @@
     "org": "Centre for Maritime Research and Experimentation (CMRE)",
     "grade": "NATO Grade G12-G14",
     "first_seen": "2026-11-26T16:47:41.410296+00:00"
+  },
+  "261946": {
+    "title": "Senior HR Business Partner Talent Pipeline | Multiple Roles and Locations",
+    "location": "Belgium-Brussels, Netherlands-The Hague, Belgium-Mons",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G17-G20",
+    "first_seen": "2026-12-23T13:10:28.798132+00:00"
   },
   "261688": {
     "title": "Senior Coordination Officer",
@@ -399,14 +399,6 @@
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-21T13:39:57.695908+00:00"
   },
-  "261868": {
-    "title": "Division Head (Resources & Management)",
-    "location": "Poland-Bydgoszcz",
-    "deadline": "22-Dec-2026, 10:59:00 PM",
-    "org": "Joint Analysis, Training and Education Centre (JATEC)",
-    "grade": "NATO Grade G20",
-    "first_seen": "2026-12-02T10:45:38.683003+00:00"
-  },
   "261831": {
     "title": "Cybersecurity Lead",
     "location": "United Kingdom-London",
@@ -446,6 +438,14 @@
     "org": "Centre for Maritime Research and Experimentation (CMRE)",
     "grade": "NATO Grade G12",
     "first_seen": "2026-12-04T10:02:21.484348+00:00"
+  },
+  "261949": {
+    "title": "Contract Specialists Talent Pipeline | Multiple Roles and Locations",
+    "location": "Belgium-Brussels, Netherlands-The Hague, United States of America-Norfolk More...",
+    "deadline": "10-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G17-G20",
+    "first_seen": "2026-12-23T13:10:28.798132+00:00"
   },
   "261773": {
     "title": "Conference Services Technician - Local Wage Rate",
