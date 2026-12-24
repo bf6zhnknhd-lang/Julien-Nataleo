@@ -1,5 +1,5 @@
 {
-  "total": 66,
+  "total": 65,
   "jobs": [
     {
       "job_number": "261950",
@@ -11,7 +11,7 @@
       "first_seen": "2026-12-23T19:35:37.477903+00:00",
       "salary": "4,895.22Euro (EUR) Monthly",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261950",
-      "is_new": true,
+      "is_new": false,
       "match_score": 6,
       "matched_keywords": [
         "financial",
@@ -782,20 +782,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261873",
-      "title": "Staff Officer (Exercise Coordination & Alignment)",
-      "location": "United States of America-Norfolk",
-      "deadline": "23-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Supreme Allied Commander Transformation (HQ SACT)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-02T20:40:03.419205+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261873",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261904",
       "title": "Staff Officer (Operations Assessment Analyst)",
       "location": "Germany-Ulm",
@@ -950,5 +936,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-23T19:36:14.441762+00:00"
+  "generated_at": "2026-12-24T13:19:48.757278+00:00"
 }
