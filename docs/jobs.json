@@ -1,5 +1,5 @@
 {
-  "total": 65,
+  "total": 64,
   "jobs": [
     {
       "job_number": "261950",
@@ -530,20 +530,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261822",
-      "title": "Political Advisor",
-      "location": "Türkiye-Izmir",
-      "deadline": "24-Dec-2026, 10:59:00 PM",
-      "org": "Headquarters Allied Land Command (HQ LANDCOM)",
-      "grade": "NATO Grade G22",
-      "first_seen": "2026-11-24T08:33:58.461017+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261822",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261443",
       "title": "Principal Assistant (GENAD 2030)",
       "location": "Belgium-Brussels",
@@ -936,5 +922,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-24T19:35:40.580730+00:00"
+  "generated_at": "2026-12-25T13:08:36.235359+00:00"
 }
