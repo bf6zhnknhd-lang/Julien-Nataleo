@@ -215,6 +215,30 @@
     "grade": "NATO Grade G12-G14",
     "first_seen": "2026-11-26T16:47:41.410296+00:00"
   },
+  "261574": {
+    "title": "Senior Technician (Digital Communications Services)",
+    "location": "FI-Mikkeli",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-28T14:56:28.785831+00:00"
+  },
+  "261587": {
+    "title": "Senior Technician (Digital Communication Services)",
+    "location": "Norway-Bodo",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-28T14:56:28.785831+00:00"
+  },
+  "261582": {
+    "title": "Senior Technician (Configuration Management)",
+    "location": "Norway-Bodo",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G10",
+    "first_seen": "2026-12-28T14:56:28.785831+00:00"
+  },
   "261946": {
     "title": "Senior HR Business Partner Talent Pipeline | Multiple Roles and Locations",
     "location": "Belgium-Brussels, Netherlands-The Hague, Belgium-Mons",
@@ -246,6 +270,14 @@
     "org": "NATO International Staff (NATO IS)",
     "grade": "NATO Grade G15",
     "first_seen": "2026-12-12T02:42:02.618331+00:00"
+  },
+  "261573": {
+    "title": "Principal Technician (Digital Infrastructure)",
+    "location": "FI-Mikkeli",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G12",
+    "first_seen": "2026-12-28T14:56:28.785831+00:00"
   },
   "261871": {
     "title": "Principal Technician (Cyber Operator)",
@@ -366,6 +398,14 @@
     "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
     "grade": "NATO Grade G17",
     "first_seen": "2026-12-12T02:42:02.618331+00:00"
+  },
+  "261583": {
+    "title": "Head, Service Operations Branch",
+    "location": "Norway-Bodo",
+    "deadline": "03-Jan-2027, 10:59:00 PM",
+    "org": "NATO Communications and Information Agency (NCIA)",
+    "grade": "NATO Grade G17",
+    "first_seen": "2026-12-28T14:56:28.785831+00:00"
   },
   "261886": {
     "title": "Head, Business Management Systems",

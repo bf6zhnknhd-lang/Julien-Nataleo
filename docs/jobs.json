@@ -1,6 +1,76 @@
 {
-  "total": 64,
+  "total": 69,
   "jobs": [
+    {
+      "job_number": "261583",
+      "title": "Head, Service Operations Branch",
+      "location": "Norway-Bodo",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G17",
+      "first_seen": "2026-12-28T14:56:28.785831+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261583",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261573",
+      "title": "Principal Technician (Digital Infrastructure)",
+      "location": "FI-Mikkeli",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G12",
+      "first_seen": "2026-12-28T14:56:28.785831+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261573",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261582",
+      "title": "Senior Technician (Configuration Management)",
+      "location": "Norway-Bodo",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-28T14:56:28.785831+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261582",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261587",
+      "title": "Senior Technician (Digital Communication Services)",
+      "location": "Norway-Bodo",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-28T14:56:28.785831+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261587",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
+    {
+      "job_number": "261574",
+      "title": "Senior Technician (Digital Communications Services)",
+      "location": "FI-Mikkeli",
+      "deadline": "03-Jan-2027, 10:59:00 PM",
+      "org": "NATO Communications and Information Agency (NCIA)",
+      "grade": "NATO Grade G10",
+      "first_seen": "2026-12-28T14:56:28.785831+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261574",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
     {
       "job_number": "261950",
       "title": "TEMP POSITION - Financial Assistant (Centralised Finance and Accounting)",
@@ -922,5 +992,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-27T18:15:58.043304+00:00"
+  "generated_at": "2026-12-28T14:57:01.310704+00:00"
 }
