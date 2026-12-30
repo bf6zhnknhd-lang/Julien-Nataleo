@@ -1,6 +1,20 @@
 {
-  "total": 68,
+  "total": 69,
   "jobs": [
+    {
+      "job_number": "261875",
+      "title": "Staff Officer (Construction and Industrial Security)",
+      "location": "Belgium-Mons",
+      "deadline": "25-Jan-2027, 10:59:00 PM",
+      "org": "NATO CIS Group (NCISG)",
+      "grade": "NATO Grade G15",
+      "first_seen": "2026-12-30T13:43:41.336595+00:00",
+      "salary": "",
+      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261875",
+      "is_new": true,
+      "match_score": 0,
+      "matched_keywords": []
+    },
     {
       "job_number": "261950",
       "title": "TEMP POSITION - Financial Assistant (Centralised Finance and Accounting)",
@@ -978,5 +992,5 @@
       "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-30T08:00:52.845466+00:00"
+  "generated_at": "2026-12-30T13:44:13.824710+00:00"
 }
