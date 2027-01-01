@@ -1,5 +1,5 @@
 {
-  "total": 69,
+  "total": 65,
   "jobs": [
     {
       "job_number": "261950",
@@ -894,20 +894,6 @@
       "matched_keywords": []
     },
     {
-      "job_number": "261806",
-      "title": "TEMPORARY STAFF: Staff Officer (Nex Gen M&S Integration)",
-      "location": "Belgium-Mons",
-      "deadline": "31-Dec-2026, 10:59:00 PM",
-      "org": "Supreme Headquarters Allied Powers Europe (SHAPE)",
-      "grade": "NATO Grade G15",
-      "first_seen": "2026-12-10T10:46:53.258855+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261806",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
       "job_number": "261813",
       "title": "Technician (Climate Control – Air Conditioning)",
       "location": "Netherlands-Brunssum",
@@ -917,20 +903,6 @@
       "first_seen": "2026-12-22T13:33:36.193005+00:00",
       "salary": "",
       "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261813",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "250739",
-      "title": "Temporary Staff (DIANA)",
-      "location": "United Kingdom-London, EE-Tallinn, CA-Halifax",
-      "deadline": "31-Dec-2026, 10:59:00 PM",
-      "org": "Defence Innovation Accelerator for the North Atlantic (DIANA)",
-      "grade": "Apply|Add to My Job Cart",
-      "first_seen": "2026-10-06T11:06:45.981458+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=250739",
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
@@ -962,35 +934,7 @@
       "is_new": false,
       "match_score": 0,
       "matched_keywords": []
-    },
-    {
-      "job_number": "260214",
-      "title": "Visiting Researcher Programme (VRP)",
-      "location": "Italy-La Spezia",
-      "deadline": "31-Dec-2026, 10:59:00 PM",
-      "org": "Centre for Maritime Research and Experimentation (CMRE)",
-      "grade": "NATO Grade G2",
-      "first_seen": "2026-10-06T11:06:45.981458+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=260214",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
-    },
-    {
-      "job_number": "260215",
-      "title": "Visiting Scientist Programme",
-      "location": "Italy-La Spezia",
-      "deadline": "31-Dec-2026, 10:59:00 PM",
-      "org": "Centre for Maritime Research and Experimentation (CMRE)",
-      "grade": "NATO Grade G11",
-      "first_seen": "2026-10-06T11:06:45.981458+00:00",
-      "salary": "",
-      "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=260215",
-      "is_new": false,
-      "match_score": 0,
-      "matched_keywords": []
     }
   ],
-  "generated_at": "2026-12-31T13:57:37.980805+00:00"
+  "generated_at": "2027-01-01T14:34:41.453490+00:00"
 }
